@@ -28,4 +28,18 @@ Esse sistema mostrará onde estão localizados todos envolvidos citados acima e 
 Aqui teremos nosso Objetivo Geral e Objetivo Específico.  
   
 ### Objetivo Geral  
-O sistema irá cadastrar indivíduos, grupos de pessoas e empresas filantrópicas. Fará com que aumente a visibilidade de suas campanhas.
+O sistema irá cadastrar indivíduos, grupos de pessoas e empresas filantrópicas. Fará com que aumente a visibilidade de suas campanhas.  
+
+### Objetivo Específico  
+
+***
+
+## Levantamento de Requisitos  
+
+### Requisitos Funcionais  
+
+### Requisitos Não-Funcionais  
+
+***
+
+## Cronograma  
