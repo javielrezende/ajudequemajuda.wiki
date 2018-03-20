@@ -44,3 +44,7 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 ***
 
 ## Cronograma  
+
+|                         | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+| :---------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+|                         |     |     |     |     |     |     |     |     |     |     |  
