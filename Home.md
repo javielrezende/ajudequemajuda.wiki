@@ -34,17 +34,19 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 * Estudar linguagens referentes ao projeto  
 * Modelar diagrama ER  
 * Estudar sobre controles de acesso  
-* Estudar sobre autenticação e interação com redes sociais
+* Estudar sobre autenticação e interação com redes sociais  
+* Estudar api do google maps
 * Modelar layout do Sistema  
 * Escrever o relatório  
 * Desenvolver o Sistema  
 
-
 ***
 
 ## Levantamento de Requisitos  
+A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais  
 
 ### Requisitos Funcionais  
+
 
 ### Requisitos Não-Funcionais  
 
@@ -52,6 +54,21 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 
 ## Cronograma  
 
-|                         | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
-| :---------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-|                         |     |     |     |     |     |     |     |     |     |     |  
+|                                         | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
+| :-------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| Estudar linguagens de programação       |  O  |     |     |     |     |     |     |     |     |     |  
+| Escrever documentações no git           |  O  |     |     |     |     |     |     |     |     |     |  
+| Estudar controles de acesso             |     |     |     |     |     |     |     |     |     |     |  
+| Estudar autenticação com redes sociais  |     |     |     |     |     |     |     |     |     |     |  
+| Estudar interação com redes sociais     |     |     |     |     |     |     |     |     |     |     |  
+| Estudar api do google maps              |     |     |     |     |     |     |     |     |     |     |  
+| Modelar layout do sistema               |     |     |     |     |     |     |     |     |     |     |  
+| Escrever o relatório                    |     |     |     |     |     |     |     |     |     |     |  
+| Implemenatar o crud das empresas        |     |     |     |     |     |     |     |     |     |     |  
+| Implementar o crud dos usuários         |     |     |     |     |     |     |     |     |     |     |  
+| Implementar o crud de campanhas         |     |     |     |     |     |     |     |     |     |     |  
+
+Legenda:  
+* X -> Concluído  
+* O -> Em andamento  
+* ! -> Atrasado  
