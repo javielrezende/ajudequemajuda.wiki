@@ -46,9 +46,20 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais  
 
 ### Requisitos Funcionais  
-
+* Criar, editar e excluir empresas  
+* Criar, editar e excluir campanhas  
+* Criar, editar e excluir usuários  
+* Informar as empresas e suas campanhas  
+* Disponibilizar a possibilidade de compartilhar a campanha no facebook  
+* Usuário receber informações da campanha via e-mail  
+* Gerar relatórios para empresas sobre doações recebidas  
+* Disponibilizar o mapa de Pelotas com as empresas cadastradas  
+* Disponibilizar galeria de imagens com doações recebidas  
 
 ### Requisitos Não-Funcionais  
+* Sistema será WEB  
+* Apenas o administrador do sistema e as empresas filantrópicas poderão ver os relatórios das doações
+
 
 ***
 
