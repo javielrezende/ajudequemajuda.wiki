@@ -25,12 +25,19 @@ A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda
 ***  
    
 ## Objetivos  
-A seguir serão apresentados o Objetivo Geral e o Objetivo Específico.  
+Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.  
   
 ### Objetivo Geral  
 O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos de pessoas e empresas filantrópicas. Espera-se que suas campanhas se tornem mais visíveis captando mais recursos para as doações.  
 
-### Objetivo Específico  
+### Objetivos Específicos  
+* Estudar linguagens referentes ao projeto  
+* Modelar diagrama ER  
+* Estudar sobre controles de acesso  
+* Estudar sobre autenticação e interação com redes sociais
+* Modelar layout do Sistema  
+* Escrever o relatório  
+* Desenvolver o Sistema  
 
 
 ***
