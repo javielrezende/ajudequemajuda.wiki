@@ -1,6 +1,7 @@
 ![SENAC](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/logo_senac.png)  
   
 # AjudeQuemAjuda  
+## Facilitando Doações  
 Sistema que cadastrará pessoas e instituições filantrópicas, dando uma maior visibilidade às suas ações e necessidades.  
   
 ***  
