@@ -17,7 +17,7 @@ Professor Mestre Angelo Gonçalves da Luz
   
 ***  
   
-## Motivação/Justificativa  
+## Motivação / Justificativa  
 Por um lado, a crise financeira bate à porta de instituições e organizações que têm projetos sociais em andamento. Os espaços recebem cada vez menos voluntários, e as doações se tornam mais raras. Muitas vezes, quando o telefone toca, do outro lado está um colaborador avisando que vai reduzir ou até mesmo cessar as contribuições.
 Por outro lado, passar algumas horas em um asilo, dar um prato de comida, repassar as roupas que não usa, dedicar um tempo de carinho a crianças doentes, emprestar o ouvido a quem precisa falar, ser um doador de sangue, de dinheiro, etc. A vida se torna mais completa quando indivíduos, empresas, governos e organizações da sociedade civil (ONGs) praticam a doação em favor da dignidade humana e formam cidadãos conscientes da necessidade do outro.
 Muitas vezes temos algo para doar mas não sabemos como destinar. Existem pessoas, grupos e empresas que fazem isso, mas temos dificuldade em descobrir onde elas estão e o que estão precisando.
@@ -55,12 +55,14 @@ A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionai
 * Usuário receber informações da campanha via e-mail  
 * Gerar relatórios para empresas sobre doações recebidas  
 * Disponibilizar o mapa de Pelotas com as empresas cadastradas  
+* Enviar e-mail para usuários informando campanhas
 * Disponibilizar galeria de imagens com doações recebidas  
 
 ### Requisitos Não-Funcionais  
 * Sistema será WEB  
-* Apenas o administrador do sistema e as empresas filantrópicas poderão ver os relatórios das doações
-
+* Apenas o administrador do sistema e as empresas filantrópicas poderão gerar relatórios de doações  
+* Usará api do Google Maps  
+* Colocar as necessidades urgentes das Empresas como destaque  
 
 ***
 
