@@ -52,10 +52,11 @@ A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionai
 * Criar, editar e excluir usuários  
 * Informar as empresas e suas campanhas  
 * Disponibilizar a possibilidade de compartilhar a campanha no facebook  
-* Usuário receber informações da campanha via e-mail  
+* Receber informações da campanha via e-mail  
+* Marcar interesse na campanha  
 * Gerar relatórios para empresas sobre doações recebidas  
 * Disponibilizar o mapa de Pelotas com as empresas cadastradas  
-* Enviar e-mail para usuários informando campanhas
+* Enviar e-mail para usuários informando campanhas  
 * Disponibilizar galeria de imagens com doações recebidas  
 
 ### Requisitos Não-Funcionais  
