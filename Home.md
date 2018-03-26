@@ -29,7 +29,7 @@ A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda
 Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.  
   
 ### Objetivo Geral  
-O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos de pessoas e empresas filantrópicas. Espera-se que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
+O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos de pessoas e empresas filantrópicas de modo que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
 
 ### Objetivos Específicos  
 * Estudar linguagens referentes ao projeto  
@@ -44,16 +44,16 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 ***
 
 ## Levantamento de Requisitos  
-A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais  
+A técnica utilizada para o levantamento de requisitos foi a entrevista. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
 
 ### Requisitos Funcionais  
-* Criar, editar e excluir empresas  
-* Criar, editar e excluir campanhas  
-* Criar, editar e excluir usuários  
-* Informar as empresas e suas campanhas  
-* Disponibilizar a possibilidade de compartilhar a campanha no facebook  
-* Receber informações da campanha via e-mail  
-* Marcar interesse na campanha  
+* Gerenciar empresas(Criar, editar e excluir)  
+* Gerenciar campanhas(Criar, editar e excluir)  
+* Gerenciar usuários(Criar, editar e excluir)  
+* Apresentar informações referentes às empresas filantrópicas e suas campanhas  
+* Disponibilizar a possibilidade de compartilhar a campanha no Facebook  
+* Enviar informações da campanha via e-mail  
+* Possibilitar que o usuário marque interesse na campanha  
 * Gerar relatórios para empresas sobre doações recebidas  
 * Disponibilizar o mapa de Pelotas com as empresas cadastradas  
 * Enviar e-mail para usuários informando campanhas  
@@ -64,6 +64,7 @@ A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionai
 * Apenas o administrador do sistema e as empresas filantrópicas poderão gerar relatórios de doações  
 * Usará api do Google Maps  
 * Colocar as necessidades urgentes das Empresas como destaque  
+* A interface deverá ser fácil de ser entendida pelo usuário  
 
 ***
 
@@ -71,17 +72,17 @@ A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionai
 
 |                                         | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
 | :-------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Estudar linguagens de programação       |  O  |     |     |     |     |     |     |     |     |     |  
-| Escrever documentações no git           |  O  |     |     |     |     |     |     |     |     |     |  
-| Estudar controles de acesso             |     |     |     |     |     |     |     |     |     |     |  
-| Estudar autenticação com redes sociais  |     |     |     |     |     |     |     |     |     |     |  
-| Estudar interação com redes sociais     |     |     |     |     |     |     |     |     |     |     |  
-| Estudar api do google maps              |     |     |     |     |     |     |     |     |     |     |  
-| Modelar layout do sistema               |     |     |     |     |     |     |     |     |     |     |  
-| Escrever o relatório                    |     |     |     |     |     |     |     |     |     |     |  
-| Implemenatar o crud das empresas        |     |     |     |     |     |     |     |     |     |     |  
-| Implementar o crud dos usuários         |     |     |     |     |     |     |     |     |     |     |  
-| Implementar o crud de campanhas         |     |     |     |     |     |     |     |     |     |     |  
+| Estudar linguagens de programação       |  O  |  O  |  O  |     |     |     |     |     |     |     |  
+| Atualizar o git                         |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Estudar controles de acesso             |     |     |     |     |  O  |  O  |     |     |     |     |  
+| Estudar autenticação com redes sociais  |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Estudar interação com redes sociais     |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Estudar api do google maps              |     |     |     |     |     |     |     |  O  |  O  |     |  
+| Modelar layout do sistema               |     |     |  O  |  O  |     |     |     |     |     |     |  
+| Escrever o relatório                    |     |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  
+| Implemenatar o crud das empresas        |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar o crud dos usuários         |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar o crud de campanhas         |     |     |  O  |  O  |  O  |     |     |     |     |     |  
 
 Legenda:  
 * X -> Concluído  
