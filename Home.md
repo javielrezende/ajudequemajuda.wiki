@@ -44,12 +44,15 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 ***
 
 ## Levantamento de Requisitos  
-A técnica utilizada para o levantamento de requisitos foi a entrevista. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
+As técnicas utilizadas para o levantamento de requisitos foram a entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
 
 ### Requisitos Funcionais  
 * Gerenciar empresas(Criar, editar e excluir)  
+   * O sistema permitirá cadastrar, editar e excluir novas empresas  
 * Gerenciar campanhas(Criar, editar e excluir)  
+   * O sistema permitirá cadastrar, editar e excluir novas empresas  
 * Gerenciar usuários(Criar, editar e excluir)  
+   * O sistema permitirá cadastrar, editar e excluir novas empresas  
 * Apresentar informações referentes às empresas filantrópicas e suas campanhas  
 * Disponibilizar a possibilidade de compartilhar a campanha no Facebook  
 * Enviar informações da campanha via e-mail  
