@@ -48,7 +48,7 @@ As técnicas utilizadas para o levantamento de requisitos foram a entrevista e o
 
 ### Requisitos Funcionais  
 * Gerenciar empresas(Criar, editar e excluir)  
-   * O sistema permitirá cadastrar, editar e excluir novas empresas  
+   O sistema permitirá cadastrar, editar e excluir novas empresas  
 * Gerenciar campanhas(Criar, editar e excluir)  
    * O sistema permitirá cadastrar, editar e excluir novas empresas  
 * Gerenciar usuários(Criar, editar e excluir)  
@@ -63,7 +63,7 @@ As técnicas utilizadas para o levantamento de requisitos foram a entrevista e o
 * Disponibilizar galeria de imagens com doações recebidas  
 
 ### Requisitos Não-Funcionais  
-* Sistema será WEB  
+* Sistema precisará de acesso à internet  
 * Apenas o administrador do sistema e as empresas filantrópicas poderão gerar relatórios de doações  
 * Usará api do Google Maps  
 * Colocar as necessidades urgentes das Empresas como destaque  
