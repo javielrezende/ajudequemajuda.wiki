@@ -62,7 +62,7 @@ As técnicas utilizadas para o levantamento de requisitos foram entrevista e obs
 * Possibilitar que o usuário marque interesse na campanha  
    Os usuários poderão marcar interesse nas campanhas para acompanhá-las  
 * Gerar relatórios para empresas sobre doações recebidas  
-   As empresas poderão alimentar o sistema  obtendo relatórios sobre o que receberam para as doações  
+   As empresas poderão alimentar o sistema  obtendo relatórios sobre doações recebidas  
 * Disponibilizar o mapa de Pelotas com as empresas cadastradas  
    Os usuários do sistema poderão ver o mapa de Pelotas com as empresas cadastradas  
 * Disponibilizar galeria de imagens com doações recebidas  
