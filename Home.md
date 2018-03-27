@@ -44,23 +44,29 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 ***
 
 ## Levantamento de Requisitos  
-As técnicas utilizadas para o levantamento de requisitos foram a entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
+As técnicas utilizadas para o levantamento de requisitos foram entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
 
 ### Requisitos Funcionais  
 * Gerenciar empresas(Criar, editar e excluir)  
    O sistema permitirá cadastrar, editar e excluir novas empresas  
 * Gerenciar campanhas(Criar, editar e excluir)  
-   * O sistema permitirá cadastrar, editar e excluir novas empresas  
+   O sistema permitirá cadastrar, editar e excluir novas campanhas  
 * Gerenciar usuários(Criar, editar e excluir)  
-   * O sistema permitirá cadastrar, editar e excluir novas empresas  
+   O sistema permitirá cadastrar, editar e excluir novos usuários  
 * Apresentar informações referentes às empresas filantrópicas e suas campanhas  
+   O sistema mostrará as informações de todas as empresas cadastradas e também suas campanhas  
 * Disponibilizar a possibilidade de compartilhar a campanha no Facebook  
+   Tanto o usuário quanto as empresas poderão compartilhar as campanhas pelo Facebook  
 * Enviar informações da campanha via e-mail  
+   As empresas poderão enviar campanhas para usuários cadastrados  
 * Possibilitar que o usuário marque interesse na campanha  
+   Os usuários poderão marcar interesse nas campanhas para acompanhá-las  
 * Gerar relatórios para empresas sobre doações recebidas  
+   As empresas poderão alimentar o sistema  obtendo relatórios sobre o que receberam para as doações  
 * Disponibilizar o mapa de Pelotas com as empresas cadastradas  
-* Enviar e-mail para usuários informando campanhas  
+   Os usuários do sistema poderão ver o mapa de Pelotas com as empresas cadastradas  
 * Disponibilizar galeria de imagens com doações recebidas  
+   As empresas poderão enviar fotos de doações recebidas para o sistema  
 
 ### Requisitos Não-Funcionais  
 * Sistema precisará de acesso à internet  
