@@ -79,19 +79,25 @@ As técnicas utilizadas para o levantamento de requisitos foram entrevista e obs
 
 ## Cronograma  
 
-|                                         | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |
-| :-------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| Estudar linguagens de programação       |  O  |  O  |  O  |     |     |     |     |     |     |     |  
-| Atualizar o git                         |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
-| Estudar controles de acesso             |     |     |     |     |  O  |  O  |     |     |     |     |  
-| Estudar autenticação com redes sociais  |     |     |     |     |     |  O  |  O  |  O  |     |     |  
-| Estudar interação com redes sociais     |     |     |     |     |     |  O  |  O  |  O  |     |     |  
-| Estudar api do google maps              |     |     |     |     |     |     |     |  O  |  O  |     |  
-| Modelar layout do sistema               |     |     |  O  |  O  |     |     |     |     |     |     |  
-| Escrever o relatório                    |     |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  
-| Implemenatar o crud das empresas        |     |     |  O  |  O  |  O  |     |     |     |     |     |  
-| Implementar o crud dos usuários         |     |     |  O  |  O  |  O  |     |     |     |     |     |  
-| Implementar o crud de campanhas         |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+|                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |  
+| :----------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |  
+| Estudar linguagens de programação                |  O  |  O  |  O  |     |     |     |     |     |     |     |  
+| Atualizar o git                                  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Estudar controles de acesso                      |     |     |     |     |  O  |  O  |     |     |     |     |  
+| Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Estudar api do google maps                       |     |     |     |     |     |     |     |  O  |  O  |     |  
+| Modelar layout do sistema                        |     |     |  O  |  O  |     |     |     |     |     |     |  
+| Escrever o relatório                             |     |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  
+| Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Implementar autenticação do usuário              |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar o crud das empresas                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar o crud dos usuários                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar o crud de campanhas                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Programar controles de acesso                    |     |     |     |     |  O  |  O  |     |     |     |     |  
+| Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Programar interação com redes sociais            |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Programar api do google maps                     |     |     |     |     |     |     |     |  O  |  O  |     |  
 
 Legenda:  
 * X -> Concluído  
