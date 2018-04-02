@@ -2,7 +2,7 @@
   
 # AjudeQuemAjuda  
 ## Facilitando Doações  
-Sistema que cadastrará pessoas e instituições filantrópicas, dando uma maior visibilidade às suas ações e necessidades.  
+Sistema que cadastrará indivíduos, grupos e entidades filantrópicas, dando uma maior visibilidade às suas ações e necessidades.  
   
 ***  
   
@@ -20,8 +20,8 @@ Professor Mestre Angelo Gonçalves da Luz
 ## Motivação / Justificativa  
 Por um lado, a crise financeira bate à porta de instituições e organizações que têm projetos sociais em andamento. Os espaços recebem cada vez menos voluntários, e as doações se tornam mais raras. Muitas vezes, quando o telefone toca, do outro lado está um colaborador avisando que vai reduzir ou até mesmo cessar as contribuições.
 Por outro lado, passar algumas horas em um asilo, dar um prato de comida, repassar as roupas que não usa, dedicar um tempo de carinho a crianças doentes, emprestar o ouvido a quem precisa falar, ser um doador de sangue, de dinheiro, etc. A vida se torna mais completa quando indivíduos, empresas, governos e organizações da sociedade civil (ONGs) praticam a doação em favor da dignidade humana e formam cidadãos conscientes da necessidade do outro.
-Muitas vezes temos algo para doar mas não sabemos como destinar. Existem pessoas, grupos e empresas que fazem isso, mas temos dificuldade em descobrir onde elas estão e o que estão precisando.
-A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda, que visa mostrar onde estão localizadas essas pessoas, grupos e empresas e mostrará o que precisam.  
+Muitas vezes temos algo para doar mas não sabemos como destinar. Existem pessoas, grupos e entidades filantrópicas que fazem isso, mas temos dificuldade em descobrir onde elas estão e o que estão precisando.
+A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda, que visa mostrar onde estão localizadas esses indivíduos, grupos e entidades e mostrará o que precisam.  
   
 ***  
    
@@ -29,7 +29,7 @@ A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda
 Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.  
   
 ### Objetivo Geral  
-O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos de pessoas e empresas filantrópicas de modo que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
+O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos e entidades filantrópicas de modo que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
 
 ### Objetivos Específicos  
 * Estudar linguagens referentes ao projeto  
@@ -47,34 +47,36 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 As técnicas utilizadas para o levantamento de requisitos foram entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
 
 ### Requisitos Funcionais  
-* Gerenciar empresas(Criar, editar e excluir)  
-   O sistema permitirá cadastrar, editar e excluir novas empresas  
+* Gerenciar entidades(Criar, editar e excluir)  
+   O sistema permitirá cadastrar, editar e excluir novas entidades  
 * Gerenciar campanhas(Criar, editar e excluir)  
    O sistema permitirá cadastrar, editar e excluir novas campanhas  
 * Gerenciar usuários(Criar, editar e excluir)  
    O sistema permitirá cadastrar, editar e excluir novos usuários  
-* Apresentar informações referentes às empresas filantrópicas e suas campanhas  
-   O sistema mostrará as informações de todas as empresas cadastradas e também suas campanhas  
+* Apresentar informações referentes às entidades filantrópicas e suas campanhas  
+   O sistema mostrará as informações de todas as entidades cadastradas e também suas campanhas  
 * Disponibilizar a possibilidade de compartilhar a campanha no Facebook  
-   Tanto o usuário quanto as empresas poderão compartilhar as campanhas pelo Facebook  
+   Tanto o usuário quanto as entidades poderão compartilhar as campanhas pelo Facebook  
 * Enviar informações da campanha via e-mail  
-   As empresas poderão enviar campanhas para usuários cadastrados  
+   As entidades poderão enviar campanhas para usuários cadastrados  
 * Possibilitar que o usuário marque interesse na campanha  
    Os usuários poderão marcar interesse nas campanhas para acompanhá-las  
 * Possibilitar que campanhas possam ter curtidas e comentários  
    Os usuários poderão curtir e comentar sobre as campanhas qualificando as empresas  
-* Gerar relatórios para empresas sobre doações recebidas  
-   As empresas poderão alimentar o sistema  obtendo relatórios sobre doações recebidas  
-* Disponibilizar o mapa de Pelotas com as empresas cadastradas  
-   Os usuários do sistema poderão ver o mapa de Pelotas com as empresas cadastradas  
+* Disponibilizar o mapa de Pelotas com as entidades cadastradas  
+   Os usuários do sistema poderão ver o mapa de Pelotas com as entidades cadastradas  
 * Disponibilizar galeria de imagens com doações recebidas  
-   As empresas poderão enviar fotos de doações recebidas para o sistema  
+   As entidades poderão enviar fotos de doações recebidas para o sistema  
 
 ### Requisitos Não-Funcionais  
 * Sistema precisará de acesso à internet  
-* Apenas o administrador do sistema e as empresas filantrópicas poderão gerar relatórios de doações  
+* Apenas o administrador do sistema e as entidades filantrópicas poderão gerar relatórios  
+* Apenas o administrador poderá criar e excluir o cadastro de entidades  
+* Visitantes sem cadastro poderão solicitar a abertura de cadastro como entidade  
+* Usuário ao marcar interesse na campanha terá informações na tela inicial  
+* Usuário poderá optar por não receber e-mail sobre campanhas  
 * Usará api do Google Maps  
-* Colocar as necessidades urgentes das Empresas como destaque  
+* Colocar as necessidades urgentes das entidades como destaque  
 * A interface deverá ser fácil de ser entendida pelo usuário  
 
 ***
@@ -93,7 +95,7 @@ As técnicas utilizadas para o levantamento de requisitos foram entrevista e obs
 | Escrever o relatório                             |     |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  
 | Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Implementar autenticação do usuário              |     |     |  O  |  O  |  O  |     |     |     |     |     |  
-| Implementar o crud das empresas                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar o crud das entidades                 |     |     |  O  |  O  |  O  |     |     |     |     |     |  
 | Implementar o crud dos usuários                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
 | Implementar o crud de campanhas                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
 | Programar controles de acesso                    |     |     |     |     |  O  |  O  |     |     |     |     |  
