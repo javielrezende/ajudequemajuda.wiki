@@ -2,7 +2,7 @@
   
 # AjudeQuemAjuda  
 ## Facilitando Doações  
-Sistema que cadastrará indivíduos, grupos e entidades filantrópicas, dando uma maior visibilidade às suas ações e necessidades.  
+Sistema que cadastrará **indivíduos**, **grupos** e **entidades filantrópicas**, dando uma **maior visibilidade** às suas ações e necessidades.  
   
 ***  
   
@@ -20,8 +20,8 @@ Professor Mestre Angelo Gonçalves da Luz
 ## Motivação / Justificativa  
 Por um lado, a crise financeira bate à porta de instituições e organizações que têm projetos sociais em andamento. Os espaços recebem cada vez menos voluntários, e as doações se tornam mais raras. Muitas vezes, quando o telefone toca, do outro lado está um colaborador avisando que vai reduzir ou até mesmo cessar as contribuições.
 Por outro lado, passar algumas horas em um asilo, dar um prato de comida, repassar as roupas que não usa, dedicar um tempo de carinho a crianças doentes, emprestar o ouvido a quem precisa falar, ser um doador de sangue, de dinheiro, etc. A vida se torna mais completa quando indivíduos, empresas, governos e organizações da sociedade civil (ONGs) praticam a doação em favor da dignidade humana e formam cidadãos conscientes da necessidade do outro.
-Muitas vezes temos algo para doar mas não sabemos como destinar. Existem pessoas, grupos e entidades filantrópicas que fazem isso, mas temos dificuldade em descobrir onde elas estão e o que estão precisando.
-A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda, que visa mostrar onde estão localizadas esses indivíduos, grupos e entidades e mostrará o que precisam.  
+Muitas vezes, tem-se algo para doar mas não sabe-se como destinar. Existem pessoas, grupos e entidades filantrópicas que fazem isso, mas tem-se dificuldade em descobrir onde elas estão e o que estão precisando.
+A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda, que visa mostrar onde estão localizados esses indivíduos, grupos e entidades e mostrará o que precisam.  
   
 ***  
    
@@ -87,6 +87,7 @@ As técnicas utilizadas para o levantamento de requisitos foram entrevista e obs
 | :----------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |  
 | Estudar linguagens de programação                |  O  |  O  |  O  |     |     |     |     |     |     |     |  
 | Atualizar o git                                  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Modelar diagrama ER                              |     |  O  |  O  |     |     |     |     |     |     |     |  
 | Estudar controles de acesso                      |     |     |     |     |  O  |  O  |     |     |     |     |  
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
