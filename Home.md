@@ -106,5 +106,5 @@ As técnicas utilizadas para o levantamento de requisitos foram entrevista e obs
 
 Legenda:  
 * X -> Concluído  
-* O -> Em andamento  
+* O -> Em andamento / Previsto  
 * ! -> Atrasado  
