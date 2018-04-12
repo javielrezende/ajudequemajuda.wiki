@@ -32,6 +32,8 @@ Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.
 O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos e entidades filantrópicas de modo que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
 
 ### Objetivos Específicos  
+A seguir serão listados os objetivos específicos do projeto.  
+
 * Estudar linguagens referentes ao projeto  
 * Atualizar o git  
 * Modelar diagrama ER  
@@ -57,6 +59,8 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 As técnicas utilizadas para o levantamento de requisitos foram entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
 
 ### Requisitos Funcionais  
+Os requisitos funcionais serão:  
+
 * Gerenciar entidades(Criar, editar e excluir)  
    O sistema permitirá cadastrar, editar e excluir novas entidades  
 * Gerenciar campanhas(Criar, editar e excluir)  
@@ -79,6 +83,8 @@ As técnicas utilizadas para o levantamento de requisitos foram entrevista e obs
    As entidades poderão enviar fotos de doações recebidas para o sistema  
 
 ### Requisitos Não-Funcionais  
+Os requisitos não-funcionais serão:  
+
 * Sistema precisará de acesso à internet  
 * Apenas o administrador do sistema e as entidades filantrópicas poderão gerar relatórios  
 * Apenas o administrador poderá criar e excluir o cadastro de entidades  
