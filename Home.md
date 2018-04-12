@@ -33,13 +33,23 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 
 ### Objetivos Específicos  
 * Estudar linguagens referentes ao projeto  
+* Atualizar o git  
 * Modelar diagrama ER  
 * Estudar sobre controles de acesso  
-* Estudar sobre autenticação e interação com redes sociais  
+* Estudar sobre autenticação com redes sociais  
+* Estudar sobre interação com redes sociais  
 * Estudar api do google maps
 * Modelar layout do Sistema  
 * Escrever o relatório  
-* Desenvolver o Sistema  
+* Programar telas e funcionalidades do sistema  
+* Implementar autenticação do usuário  
+* Implementar o crud das entidades  
+* Implementar o crud dos usuários  
+* Implementar o crud de campanhas  
+* Programar controles de acesso  
+* Programar autenticação com redes sociais  
+* Programar interação com redes sociais  
+* Programar api do Google maps  
 
 ***
 
