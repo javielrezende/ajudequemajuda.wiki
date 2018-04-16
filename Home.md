@@ -55,8 +55,22 @@ A seguir serão listados os objetivos específicos do projeto.
 
 ***
 
+## Diagrama de Casos de Uso  
+A seguir será mostrado o diagrama de casas de uso.  
+
+![Diagrama de Casos de Uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/inicial.png)  
+
+***
+
+## Diagrama ER  
+A seguir será mostrado o diagrama entidade relacionamento.  
+
+![Diagrama de Casos de Uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/er2_png.png)  
+
+***
+
 ## Levantamento de Requisitos  
-As técnicas utilizadas para o levantamento de requisitos foram entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.  
+As técnicas utilizadas para o levantamento de requisitos foram entrevista e observação. A seguir serão listados os Requisitos Funcionais e os Requisitos Não-Funcionais.
 
 ### Requisitos Funcionais  
 Os requisitos funcionais serão:  
