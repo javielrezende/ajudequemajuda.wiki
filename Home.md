@@ -36,6 +36,8 @@ A seguir serão listados os objetivos específicos do projeto.
 
 * Estudar linguagens referentes ao projeto  
 * Atualizar o git  
+* Integrar com Travis CI  
+* Integrar com o Heroku  
 * Modelar diagrama ER  
 * Estudar sobre controles de acesso  
 * Estudar sobre autenticação com redes sociais  
@@ -117,6 +119,8 @@ Os requisitos não-funcionais serão:
 | :----------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |  
 | Estudar linguagens de programação                |  O  |  O  |  O  |     |     |     |     |     |     |     |  
 | Atualizar o git                                  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Integrar com Travis CI                           |     |  X  |     |     |     |     |     |     |     |     |  
+| Integrar com o Heroku                            |     |  X  |     |     |     |     |     |     |     |     |  
 | Modelar diagrama ER                              |     |  O  |  O  |     |     |     |     |     |     |     |  
 | Estudar controles de acesso                      |     |     |     |     |  O  |  O  |     |     |     |     |  
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
