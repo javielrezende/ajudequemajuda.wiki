@@ -67,7 +67,7 @@ A seguir será mostrado o diagrama de casas de uso.
 ## Diagrama ER  
 A seguir será mostrado o diagrama entidade relacionamento.  
 
-![Diagrama de Casos de Uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/er1_png.png)  
+![Diagrama de Casos de Uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/er2_png.png)  
 
 ***
 
