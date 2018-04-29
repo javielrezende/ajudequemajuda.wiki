@@ -100,8 +100,10 @@ Os requisitos funcionais serão:
    As entidades poderão enviar campanhas para usuários cadastrados  
 * Possibilitar que o usuário marque interesse na campanha  
    Os usuários poderão marcar interesse nas campanhas para acompanhá-las  
-* **Possibilitar que campanhas possam ter curtidas e comentários no sistema**  
-   **Os usuários poderão curtir e comentar sobre as campanhas qualificando as empresas**  
+* **Possibilitar que campanhas possam ter curtidas no sistema(Não é atrelado ao Facebook)**  
+   ** Os usuários poderão curtir as campanhas que acharem interessantes**  
+* **Possibilitar que entidades possam ter curtidas e comentários no sistema(Não é atrelado ao Facebook)**  
+   **Os usuários poderão curtir e comentar sobre as entidades qualificando-as**  
 * Disponibilizar o mapa de Pelotas com as entidades cadastradas  
    Os usuários do sistema poderão ver o mapa de Pelotas com as entidades cadastradas  
 * Disponibilizar galeria de imagens com doações recebidas  
@@ -115,7 +117,7 @@ Os requisitos não-funcionais serão:
 * Apenas o administrador poderá criar e excluir o cadastro de entidades  
 * Visitantes sem cadastro poderão solicitar a abertura de cadastro como entidade  
 * Usuário ao marcar interesse na campanha terá informações na tela inicial  
-* **O usuário poderá curtir e fazer algum comentário sobre a entidade após receber a confirmação da doação**  
+* **O usuário poderão curtir e fazer comentários sobre entidades após receber a confirmação da doação**  
 * Usuário poderá optar por não receber e-mail sobre campanhas  
 * Usará api do Google Maps  
 * Colocar as necessidades urgentes das entidades como destaque  
