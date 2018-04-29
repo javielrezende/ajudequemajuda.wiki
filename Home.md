@@ -36,10 +36,11 @@ A seguir serão listados os objetivos específicos do projeto.
 
 * Estudar linguagens referentes ao projeto  
 * Atualizar o git  
-* Integrar com Travis CI  
-* Integrar com o Heroku  
+* **Integrar com Travis CI**  
+* **Integrar com o Heroku**  
 * Modelar diagrama ER  
 * Estudar sobre controles de acesso  
+* Escrever artigo  
 * Estudar sobre autenticação com redes sociais  
 * Estudar sobre interação com redes sociais  
 * Estudar api do google maps
@@ -83,15 +84,23 @@ Os requisitos funcionais serão:
    O sistema permitirá cadastrar, editar e excluir novas campanhas  
 * Gerenciar usuários(Criar, editar e excluir)  
    O sistema permitirá cadastrar, editar e excluir novos usuários  
+* **Gerenciar eventos(Criar, editar e excluir)**  
+   **O sistema permitirá que entidades cadastrem, editem e excluam eventos para entrega de algum benefício ao próximo**  
+* **Possibilitar que campanhas possam ter data para fim ou serem contínuas**  
+   **O sistema possibilitará que cadastre campanhas sem data final ou com previsão de término**  
 * Apresentar informações referentes às entidades filantrópicas e suas campanhas  
    O sistema mostrará as informações de todas as entidades cadastradas e também suas campanhas  
-* Disponibilizar a possibilidade de compartilhar a campanha no Facebook  
-   Tanto o usuário quanto as entidades poderão compartilhar as campanhas pelo Facebook  
+* **Possibilitar que o usuário indique o que doou, a quantidade e para qual a campanha**  
+   **O usuário poderá informar ao sistema sua doação**  
+* **Possibilitar que a entidade receba informações de recebimento de doações e marque como fidedigna**  
+   **A entidade receberá uma mensagem de recebimento de doações e poderá marcar como verdadeira ou não**  
+* Disponibilizar a possibilidade de compartilhar E curtir a campanha no Facebook  
+   Tanto o usuário quanto as entidades poderão compartilhar e curtir as campanhas no Facebook  
 * Enviar informações da campanha via e-mail  
    As entidades poderão enviar campanhas para usuários cadastrados  
 * Possibilitar que o usuário marque interesse na campanha  
    Os usuários poderão marcar interesse nas campanhas para acompanhá-las  
-* Possibilitar que campanhas possam ter curtidas e comentários  
+* Possibilitar que campanhas possam ter curtidas e comentários no sistema  
    Os usuários poderão curtir e comentar sobre as campanhas qualificando as empresas  
 * Disponibilizar o mapa de Pelotas com as entidades cadastradas  
    Os usuários do sistema poderão ver o mapa de Pelotas com as entidades cadastradas  
@@ -106,6 +115,7 @@ Os requisitos não-funcionais serão:
 * Apenas o administrador poderá criar e excluir o cadastro de entidades  
 * Visitantes sem cadastro poderão solicitar a abertura de cadastro como entidade  
 * Usuário ao marcar interesse na campanha terá informações na tela inicial  
+* **O usuário poderá curtir e fazer algum comentário sobre a entidade após receber a confirmação da doação**  
 * Usuário poderá optar por não receber e-mail sobre campanhas  
 * Usará api do Google Maps  
 * Colocar as necessidades urgentes das entidades como destaque  
@@ -123,6 +133,7 @@ Os requisitos não-funcionais serão:
 | Integrar com o Heroku                            |     |  X  |     |     |     |     |     |     |     |     |  
 | Modelar diagrama ER                              |     |  O  |  O  |     |     |     |     |     |     |     |  
 | Estudar controles de acesso                      |     |     |     |     |  O  |  O  |     |     |     |     |  
+| Escrever artigo                                  |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar api do google maps                       |     |     |     |     |     |     |     |  O  |  O  |     |  
