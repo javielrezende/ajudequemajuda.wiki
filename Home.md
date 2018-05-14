@@ -125,6 +125,19 @@ Os requisitos não-funcionais serão:
 
 ***
 
+## Tecnologias  
+As tecnologias utilizadas no sistema serão listadas a seguir.  
+
+* Framework PHP Back-end [Laravel](https://laravel.com/)  
+* Framework Front-end [Bootstrap](https://getbootstrap.com/)  
+* Biblioteca JS [jQuery](https://jquery.com/)  
+* Pré-processador de CSS [Sass](https://sass-lang.com/)  
+* Automatizador de tarefas Front-end [Gulp](https://gulpjs.com/)  
+* Integração contínua com [Travis CI](https://travis-ci.org/)  
+* Deploy com [Heroku](https://www.heroku.com/)  
+
+***
+
 ## Cronograma  
 
 |                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |  
