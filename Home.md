@@ -1,4 +1,4 @@
-![SENAC](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/logo_senac.png)  
+![SENAC](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Senac/logo_senac.png)  
   
 # AjudeQuemAjuda  
 ## Facilitando Doações  
@@ -61,14 +61,14 @@ A seguir serão listados os objetivos específicos do projeto.
 ## Diagrama de Casos de Uso  
 A seguir será mostrado o diagrama de casas de uso.  
 
-![Diagrama de Casos de Uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/casoUso2.png)  
+![Diagrama de casos de uso](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Casos%20de%20uso/casoUso2.png)  
 
 ***
 
 ## Diagrama ER  
 A seguir será mostrado o diagrama entidade relacionamento.  
 
-![Diagrama de Casos de Uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/er3_png.png)  
+![ER](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/ER/er3_png.png)  
 
 ***
 
