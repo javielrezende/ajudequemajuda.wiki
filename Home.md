@@ -136,6 +136,15 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 * Integração contínua com [Travis CI](https://travis-ci.org/)  
 * Deploy com [Heroku](https://www.heroku.com/)  
 
+![Laravel](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/laravel.png)
+![Bootstrap](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/bootstrap.png)
+![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/jquery.png)
+![JavaScript](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/js.png)
+![Sass](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/sass.png)
+![Gulp](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/gulp.png)
+![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/TravisCI.png)
+![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/heroku.png)
+
 ***
 
 ## Cronograma  
