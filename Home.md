@@ -101,7 +101,7 @@ Os requisitos funcionais serão:
 * Possibilitar que o usuário marque interesse na campanha  
    Os usuários poderão marcar interesse nas campanhas para acompanhá-las  
 * **Possibilitar que campanhas possam ter curtidas no sistema(Não é atrelado ao Facebook)**  
-   ** Os usuários poderão curtir as campanhas que acharem interessantes**  
+   **Os usuários poderão curtir as campanhas que acharem interessantes**  
 * **Possibilitar que entidades possam ter curtidas e comentários no sistema(Não é atrelado ao Facebook)**  
    **Os usuários poderão curtir e comentar sobre as entidades qualificando-as**  
 * Disponibilizar o mapa de Pelotas com as entidades cadastradas  
