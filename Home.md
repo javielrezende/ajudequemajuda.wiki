@@ -61,7 +61,7 @@ A seguir serão listados os objetivos específicos do projeto.
 ## Diagrama de Casos de Uso  
 A seguir será mostrado o diagrama de casas de uso.  
 
-![Diagrama de casos de uso](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Casos%20de%20uso/casoUso2.png)  
+![Caso de Uso](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Casos%20de%20uso/casoUso2.png)  
 
 ***
 
