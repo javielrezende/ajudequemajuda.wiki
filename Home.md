@@ -35,11 +35,11 @@ O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indiv�
 ### Objetivos Específicos  
 A seguir serão listados os objetivos específicos do projeto.  
 
-* Estudar linguagens referentes ao projeto  
-* Atualizar o git  
+* **Estudar linguagens referentes ao projeto**  
+* **Atualizar o git**  
 * **Integrar com Travis CI**  
 * **Integrar com o Heroku**  
-* Modelar diagrama ER  
+* **Modelar diagrama ER**  
 * Estudar sobre controles de acesso  
 * Escrever artigo  
 * Estudar sobre autenticação com redes sociais  
@@ -48,10 +48,11 @@ A seguir serão listados os objetivos específicos do projeto.
 * Modelar layout do Sistema  
 * Escrever o relatório  
 * Programar telas e funcionalidades do sistema  
-* Implementar autenticação do usuário  
-* Implementar o crud das entidades  
-* Implementar o crud dos usuários  
-* Implementar o crud de campanhas  
+* **Implementar autenticação do usuário**  
+* **Implementar o crud das entidades**  
+* **Implementar o crud dos usuários**  
+* Implementar o crud de campanhas 
+* Implementar o crud de eventos 
 * Programar controles de acesso  
 * Programar autenticação com redes sociais  
 * Programar interação com redes sociais  
@@ -152,23 +153,24 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 
 |                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |  
 | :----------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |  
-| Estudar linguagens de programação                |  O  |  O  |  O  |     |     |     |     |     |     |     |  
+| Estudar linguagens de programação                |  O  |  O  |  X  |     |     |     |     |     |     |     |  
 | Atualizar o git                                  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Integrar com Travis CI                           |     |  X  |     |     |     |     |     |     |     |     |  
 | Integrar com o Heroku                            |     |  X  |     |     |     |     |     |     |     |     |  
-| Modelar diagrama ER                              |     |  O  |  O  |     |     |     |     |     |     |     |  
+| Modelar diagrama ER                              |     |  O  |  X  |     |     |     |     |     |     |     |  
 | Estudar controles de acesso                      |     |     |     |     |  O  |  O  |     |     |     |     |  
 | Escrever artigo                                  |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar api do google maps                       |     |     |     |     |     |     |     |  O  |  O  |     |  
 | Modelar layout do sistema                        |     |     |  O  |  O  |     |     |     |     |     |     |  
-| Escrever o relatório                             |     |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  
+| Escrever o relatório                             |     |     |  O  |     |     |     |     |     |     |     |  
 | Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
-| Implementar autenticação do usuário              |     |     |  O  |  O  |  O  |     |     |     |     |     |  
-| Implementar o crud das entidades                 |     |     |  O  |  O  |  O  |     |     |     |     |     |  
-| Implementar o crud dos usuários                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
-| Implementar o crud de campanhas                  |     |     |  O  |  O  |  O  |     |     |     |     |     |  
+| Implementar autenticação do usuário              |     |     |  X  |     |     |     |     |     |     |     |  
+| Implementar o crud das entidades                 |     |     |  O  |  X  |     |     |     |     |     |     |  
+| Implementar o crud dos usuários                  |     |     |  O  |  X  |     |     |     |     |     |     |  
+| Implementar o crud de campanhas                  |     |     |  O  |  O  |     |     |     |     |     |     |  
+| Implementar o crud de eventos                    |     |     |  O  |  O  |     |     |     |     |     |     |  
 | Programar controles de acesso                    |     |     |     |     |  O  |  O  |     |     |     |     |  
 | Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Programar interação com redes sociais            |     |     |     |     |     |  O  |  O  |  O  |     |     |  
