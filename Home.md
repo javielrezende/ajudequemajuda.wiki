@@ -134,7 +134,6 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 * Framework Front-end [Bootstrap](https://getbootstrap.com/)  
 * Biblioteca JS [jQuery](https://jquery.com/)  
 * Pré-processador de CSS [Sass](https://sass-lang.com/)  
-* Automatizador de tarefas Front-end [Gulp](https://gulpjs.com/)  
 * Integração contínua com [Travis CI](https://travis-ci.org/)  
 * Deploy com [Heroku](https://www.heroku.com/)  
 
@@ -143,7 +142,6 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 ![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/jquery.png)
 ![JavaScript](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/js.png)
 ![Sass](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/sass.png)
-![Gulp](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/gulp.png)
 ![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/TravisCI.png)
 ![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/heroku.png)
 
