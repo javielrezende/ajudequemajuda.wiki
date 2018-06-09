@@ -1,4 +1,4 @@
-![SENAC](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Senac/logo_senac.png)  
+![Logo_Senac](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Logos/logo_senac.png)
   
 ![Logo](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Logos/logo_branco.png)  
   
