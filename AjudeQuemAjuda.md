@@ -184,11 +184,31 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 ![Sass](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/sass.png)
 ![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/TravisCI.png)
 ![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/heroku.png)
-
-***
-
+  
+***  
+  
+## Referencias  
+Neste tópico será listado as referências relacionados ao estudo para o trabalho.  
+  
+* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
+* https://oglobo.globo.com/rio/bairros/projetos-sociais-sofrem-com-falta-de-doacoes-de-voluntarios-19530525  
+* https://www.uai.com.br/app/noticia/saude/2015/12/20/noticias-saude,186536/conheca-historias-de-quem-se-dedica-a-doacao-sem-esperar-recompensas.shtml  
+* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
+* http://www.ipe.org.br/doe/por-que-doar  
+* https://www.lbv.org/doacao/doar-o-que-e  
+* https://www.dicio.com.br/  
+* https://dicionariodoaurelio.com/  
+* http://portalbebes.net/doenca-de-rhesus/  
+* https://exame.abril.com.br/mundo/os-20-paises-mais-generosos-do-mundo/  
+* site laravel  
+* site heroku  
+* site travis ci  
+* site bootsrap 4  
+* site jquery  
+* sass pre-processador de css - https://tableless.com.br/sass-um-outro-metodo-de-escrever-css/  
+  
 ## Cronograma  
-
+  
 |                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |  
 | :----------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |  
 | Estudar linguagens de programação                |  O  |  O  |  X  |     |     |     |     |     |     |     |  
