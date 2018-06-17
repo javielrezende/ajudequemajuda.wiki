@@ -24,10 +24,48 @@ As dificuldades no Brasil e no mundo estão cada vez maiores. Muitas pessoas des
 A crise financeira também bate à porta de instituições e organizações que têm projetos sociais em andamento. Os espaços recebem cada vez menos voluntários, e as doações se tornam mais raras. Muitas vezes, quando o telefone toca, do outro lado está um colaborador avisando que vai reduzir ou até mesmo cessar as contribuições.
 Passar algumas horas em um asilo, dar um prato de comida, repassar as roupas que não usa, dedicar um tempo de carinho a crianças doentes, emprestar o ouvido a quem precisa falar, ser um doador de sangue, de dinheiro, etc. A vida se torna mais completa quando indivíduos, empresas, governos e organizações da sociedade civil (ONGs) praticam a doação em favor da dignidade humana e formam cidadãos conscientes da necessidade do outro.
 Muitas vezes, tem-se algo para doar mas não sabe-se como destinar. Existem pessoas, grupos e entidades filantrópicas que fazem isso, mas tem-se dificuldade em descobrir onde elas estão e o que estão precisando. Ser um doador é estimular e reconhecer a importância desse trabalho para toda a sociedade.
-A partir das necessidades apontadas, surgiu a proposta do Sistema AjudeQuemAjuda, que visa mostrar onde estão localizados esses indivíduos, grupos e entidades e mostrará o que precisam.  
+A partir das necessidades apontadas, surgiu a proposta do **Sistema AjudeQuemAjuda**, que visa mostrar onde estão localizados esses indivíduos, grupos e entidades e mostrará o que precisam.  
   
 ***  
    
+## Referencial Teórico  
+Esta seção mostrará o referencial teórico utilizado para fundamentar a ideia do trabalho.  
+  
+### Doação e filantropia  
+Doar, segundo alguns dicionários, é transferir algo gratuitamente a outra pessoa, fazer doação de algo, entregar-se, fazer uma transferência legal de bens ou benefícios, oferecer, entregar a posse de alguma pessoa, ofertar gratuitamente alguma coisa a alguém, entre outros sinônimos.
+  
+Já filantropia, conforme alguns dicionários, significa amor à humanidade, beneficência, caridade e desprendimento, entre outros.
+  
+Palavras diferentes onde seus significados são muito próximos e se complementam na busca de ajudar o próximo.
+  
+Pesquisa produzida pela fundação britânica Charities Aid Foundation, o The World Giving Index avalia 135 países onde o assunto é filantropia. Elegem os vinte países mais generosos do mundo.	Construído com dados levantados pela consultoria Gallup na World Poll, na qual os cidadãos de 160 países respondem mais de 100 perguntas sobre diferentes temas. Com as informações obtidas, tem-se três categorias: a percentagem mensal de pessoas que costumam ajudar estranhos, a percentagem que doa dinheiro para instituições de caridade e a percentagem que dedica algum tempo para o voluntariado. O Brasil não faz parte do grupo dos mais caridosos.
+  
+Ranking dos Países mais generosos do mundo obtidos em 2016:  
+1º - Mianmar  
+2º - Estados Unidos  
+3º - Irlanda  
+4º - Nova Zelândia  
+5º - Austrália  
+
+De acordo com Paiva Netto, diretor-presidente da LBV, "a Caridade não é um sentimento de tolos. É uma estratégia de Deus, que estabelece nos corações a condição ideal para que se trabalhe, governe, empresarie, administre, pregue, exerça a Ciência, elabore a Filosofia e se viva, com espírito de Generosidade, a Religião".
+  
+O exemplo de um cidadão australiano chamado James Harrison mostra que uma doação pode se tornar bastante significativa. Quando tinha 14 anos necessitou de uma transfusão de sangue durante uma cirurgia no pulmão. Quando tornou-se maior de idade decidiu tornar-se um doador de sangue.
+O que se tornou uma curiosidade nesse fato é que descobriram um anticorpo incomum no sangue dele, capaz de impedir que crianças nascessem com danos cerebrais ou mulheres sofressem abortos por causa de uma doença chamada Rhesus(Surge da incompatibilidade dos fatores sanguíneos da mãe e da criança, onde o dela é Rh negativo e do bebê é Rh positivo). Hoje, na terceira idade, James salvou a vida de seu próprio neto e a vida de mais de dois milhões de bebês.
+  
+O que for feito pelo próximo ajuda muito. Seja fazendo doação de sangue, de medula óssea, de alimentos, de roupas, de cabelos e das inúmeras maneiras que existem de ajudar.
+  
+### Sistema Semelhante  
+Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhante ao sistema AjudeQuemAjuda. Disponível no site [vakinha.com.br](https://www.vakinha.com.br/). O sistema possibilita que qualquer pessoa que queira receber doações para benefício próprio ou de outros possa criar uma campanha, e por outro lado também pode-se fazer doações para campanhas existentes.  
+  
+**Alguns diferenciais entre os sistemas**  
+* O sistema AjudeQuemAjuda não possuirá a funcionalidade de receber doações financeiras para destinar à campanha escolhida. Porém não cobrará nenhum valor para a utilização do sistema. O Vakinha possui uma taxa de 6,4% + R$ 0,50 para cada doação que a pessoa recebe. Este valor é descontado automaticamente. Há também outra taxa de R$ 5,00 para quando a pessoa realizar o saque para a conta bancária.  
+  
+* O sistema AjudeQuemAjuda possuirá cadastro de entidades filantrópicas. Estas entidades poderão cadastrar quantas campanhas diferentes necessitarem. Para as campanhas cadastradas poderá ser criada também, eventos relacionados para a entrega do que foi arrecadada. O sistema Vakinha não possui cadastro de eventos.  
+  
+* O sistema AjudeQuemAjuda fará uma pesquisa sobre as entidades filantrópicas para liberar seu cadastro e liberar para que possam cadastrar campanhas e eventos. Será um estudo manual e minucioso sobre a responsabilidade e veracidade do intuito da entidade com relação à filantropia e não à benefícios financeiros próprios. O sistema comparado não possui restrição de cadastro.  
+  
+***  
+  
 ## Objetivos  
 Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.  
   
