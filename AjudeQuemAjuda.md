@@ -65,7 +65,15 @@ Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhant
 * O sistema AjudeQuemAjuda fará uma pesquisa sobre as entidades filantrópicas para liberar seu cadastro e liberar para que possam cadastrar campanhas e eventos. Será um estudo manual e minucioso sobre a responsabilidade e veracidade do intuito da entidade com relação à filantropia e não à benefícios financeiros próprios. O sistema comparado não possui restrição de cadastro.  
   
 ***  
+   
+## Prototipagem de telas  
+Nesta seção a prototipagem das telas serão mostradas.  
   
+### Tela principal (home)  
+tela
+  
+***  
+    
 ## Objetivos  
 Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.  
   
@@ -103,14 +111,14 @@ A seguir serão listados os objetivos específicos do projeto.
 ## Diagrama de Casos de Uso  
 A seguir será mostrado o diagrama de casas de uso.  
 
-![Caso de Uso](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Casos%20de%20uso/casoUso2.png) 
+![Caso de uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Casos%20de%20uso/casoUso2.png)
 
 ***
 
 ## Diagrama ER  
 A seguir será mostrado o diagrama entidade relacionamento.  
 
-![ER](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/ER/er3_png.png)
+![ER](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/ER/er3_png.png)
 
 ***
 
@@ -177,13 +185,12 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 * Integração contínua com [Travis CI](https://travis-ci.org/)  
 * Deploy com [Heroku](https://www.heroku.com/)  
 
-![Laravel](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/laravel.png)
-![Bootstrap](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/bootstrap.png)
-![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/jquery.png)
-![JavaScript](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/js.png)
-![Sass](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/sass.png)
-![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/TravisCI.png)
-![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Tecnologias/redimensionado/heroku.png)
+![Laravel](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/laravel.png)
+![Bootstrap](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/bootstrap.png)
+![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/jquery.png)
+![Sass](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/sass.png)
+![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/TravisCI.png)
+![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/heroku.png)
   
 ***  
   
