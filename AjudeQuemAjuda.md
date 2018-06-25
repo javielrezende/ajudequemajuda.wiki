@@ -64,11 +64,24 @@ Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhant
   
 ***  
    
-## Prototipagem de telas  
+## Telas do sistema - Prontas e prototipadas
 Nesta seção a prototipagem das telas serão mostradas.  
   
-### Tela principal (home)  
-tela
+### Tela principal concluída (home)  
+* A tela a seguir será a página principal do sistema para quando qualquer usuário sem cadastro ou sem estar logado entrar.  
+![Index](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Home%20concluida.png)
+Obs.: O design da tela principal foi feita pelo designer Gustavo Domingues Stefani.  
+E-mail: gustavodstefani@gmail.com  
+Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
+  
+### Prototipagens  
+* A tela abaixo mostrará quando o usuário logado clicar no menu principal quando estiver efetuando alguma doação.  
+![Doando + Menu](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Usu%C3%A1rio%20logado/6%20-%20Doa%C3%A7%C3%B5es%20efetuadas.png)  
+  
+* A tela a seguir mostrará a entidade logada em sua pagina principal disponibilizando número de usuários cadastrados que curtiram a entidade pelo sistema e que efetuaram algum comentário após doar.  
+![Index - Entidades](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Entidade%20logada/1%20-%20Index.png)  
+  
+Demais prototipagens  
   
 ***  
     
