@@ -81,7 +81,7 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 * A tela a seguir mostrará a entidade logada em sua pagina principal disponibilizando número de usuários cadastrados que curtiram a entidade pelo sistema e que efetuaram algum comentário após doar.  
 ![Index - Entidades](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Entidade%20logada/1%20-%20Index.png)  
   
-Demais prototipagens  
+[Demais prototipagens](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens)
   
 ***  
     
