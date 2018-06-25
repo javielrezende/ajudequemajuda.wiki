@@ -1,8 +1,8 @@
 ## Demais prototipagens  
   
 * [Usuários não cadastrados ou que não estiverem logados](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens#telas-mostradas-para-quando-algum-usu%C3%A1rio-n%C3%A3o-cadastrado-ou-que-n%C3%A3o-estiver-logado-no-sistema)
-* Usuários logados  
-* Entidades logadas  
+* [Usuários logados](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens#telas-mostradas-quando-o-usu%C3%A1rio-estiver-logado-no-sistema)
+* [Entidades logadas](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens#telas-mostradas-quando-a-entidade-estiver-logada-no-sistema)
   
 ### **Telas mostradas para quando algum usuário não cadastrado ou que não estiver logado no sistema.**  
   
