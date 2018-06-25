@@ -76,7 +76,7 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
   
 ### Prototipagens  
 * A tela abaixo mostrará quando o usuário logado clicar no menu principal quando estiver efetuando alguma doação.  
-![Doando + Menu](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Usu%C3%A1rio%20logado/6%20-%20Doa%C3%A7%C3%B5es%20efetuadas.png)  
+![Doar + menu](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Usu%C3%A1rio%20logado/1%20-%20menu.png)  
   
 * A tela a seguir mostrará a entidade logada em sua pagina principal disponibilizando número de usuários cadastrados que curtiram a entidade pelo sistema e que efetuaram algum comentário após doar.  
 ![Index - Entidades](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Entidade%20logada/1%20-%20Index.png)  
