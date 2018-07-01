@@ -177,6 +177,7 @@ Nesta seção a prototipagem das telas serão mostradas.
 ![Usuario logado + tela de eventos](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Evento%20especifico%20com%20ususario%20logado.png)  
   
 Obs.: O design das telas foram feita pelo designer Gustavo Domingues Stefani em cima do que foi prototipado no [Link](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens).  
+  
 E-mail: gustavodstefani@gmail.com  
 Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)  
   
