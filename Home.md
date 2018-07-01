@@ -236,7 +236,7 @@ Neste tópico serão listados os links que foram utilizados para pesquisas para 
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar api do google maps                       |     |     |     |     |     |     |     |  O  |  O  |     |  
-| Modelar layout do sistema                        |     |     |  O  |  O  |     |     |     |     |     |     |  
+| Modelar layout do sistema                        |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Implementar autenticação do usuário              |     |     |  X  |     |     |     |     |     |     |     |  
 | Implementar o crud das entidades                 |     |     |  O  |  X  |     |     |     |     |     |     |  
