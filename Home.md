@@ -1,8 +1,8 @@
 ![Logo](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Logos/logo_branco.png)
   
 # AjudeQuemAjuda  
-## Sistema que facilita doações  
-Sistema que cadastrará **indivíduos**, **grupos** e **entidades filantrópicas**, dando uma **maior visibilidade** às suas ações e necessidades.  
+## Sistema Web integrado a Redes Sociais para divulgação e apoio das ações de grupos filantrópicos  
+### Sistema que cadastrará **indivíduos**, **grupos** e **entidades filantrópicas**, dando uma **maior visibilidade** às suas ações e necessidades.  
   
 ***  
   
@@ -164,24 +164,23 @@ Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhant
   
 ***  
    
-## Telas do sistema - Prontas e prototipadas
+## Telas do sistema  
 Nesta seção a prototipagem das telas serão mostradas.  
-  
-### Tela principal concluída (home)  
+    
 * A tela a seguir será a página principal do sistema para quando qualquer usuário sem cadastro ou sem estar logado entrar.  
-![Index](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Home%20concluida.png)
-Obs.: O design da tela principal foi feita pelo designer Gustavo Domingues Stefani.  
+![Index](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Home%20concluida.png)  
+  
+* A tela a baixo mostrará os eventos cadastrados.  
+![Eventos cadastrados](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Eventos%20cadastrados.png)
+  
+* A tela a seguir mostrará um evento específico para quando algum usuário estiver logado no sistema  
+![Usuario logado + tela de eventos](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Evento%20especifico%20com%20ususario%20logado.png)  
+  
+Obs.: O design das telas foram feita pelo designer Gustavo Domingues Stefani em cima do que foi prototipado no [Link](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens).  
 E-mail: gustavodstefani@gmail.com  
-Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
+Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)  
   
-### Prototipagens  
-* A tela abaixo mostrará quando o usuário logado clicar no menu principal quando estiver efetuando alguma doação.  
-![Doar + menu](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Usu%C3%A1rio%20logado/1%20-%20menu.png)  
-  
-* A tela a seguir mostrará a entidade logada em sua pagina principal disponibilizando número de usuários cadastrados que curtiram a entidade pelo sistema e que efetuaram algum comentário após doar.  
-![Index - Entidades](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Entidade%20logada/1%20-%20Index.png)  
-  
-[Demais prototipagens](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens)
+[Demais prototipagens](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens)  
   
 ***  
     
