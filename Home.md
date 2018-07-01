@@ -1,6 +1,6 @@
 ![Logo](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Logos/logo_branco.png)
   
-# AjudeQuemAjuda  
+# Ajude Quem Ajuda  
 ## Sistema Web integrado a Redes Sociais para divulgação e apoio das ações de grupos filantrópicos  
 ### Sistema que cadastrará **indivíduos**, **grupos** e **entidades filantrópicas**, dando uma **maior visibilidade** às suas ações e necessidades.  
   
@@ -22,7 +22,7 @@ As dificuldades no Brasil e no mundo estão cada vez maiores. Muitas pessoas des
 A crise financeira também bate à porta de instituições e organizações que têm projetos sociais em andamento. Os espaços recebem cada vez menos voluntários, e as doações se tornam mais raras. Muitas vezes, quando o telefone toca, do outro lado está um colaborador avisando que vai reduzir ou até mesmo cessar as contribuições.
 Passar algumas horas em um asilo, dar um prato de comida, repassar as roupas que não usa, dedicar um tempo de carinho a crianças doentes, emprestar o ouvido a quem precisa falar, ser um doador de sangue, de dinheiro, etc. A vida se torna mais completa quando indivíduos, empresas, governos e organizações da sociedade civil (ONGs) praticam a doação em favor da dignidade humana e formam cidadãos conscientes da necessidade do outro.
 Muitas vezes, tem-se algo para doar mas não sabe-se como destinar. Existem pessoas, grupos e entidades filantrópicas que fazem isso, mas tem-se dificuldade em descobrir onde elas estão e o que estão precisando. Ser um doador é estimular e reconhecer a importância desse trabalho para toda a sociedade.
-A partir das necessidades apontadas, surgiu a proposta do **Sistema AjudeQuemAjuda**, que visa mostrar onde estão localizados esses indivíduos, grupos e entidades e mostrará o que precisam.  
+A partir das necessidades apontadas, surgiu a proposta do **Sistema Ajude Quem Ajuda**, que visa mostrar onde estão localizados esses indivíduos, grupos e entidades e mostrará o que precisam.  
   
 ***  
    
@@ -153,14 +153,14 @@ O que se tornou uma curiosidade nesse fato é que descobriram um anticorpo incom
 O que for feito pelo próximo ajuda muito. Seja fazendo doação de sangue, de medula óssea, de alimentos, de roupas, de cabelos e das inúmeras maneiras que existem de ajudar.
   
 ### Sistema Semelhante  
-Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhante ao sistema AjudeQuemAjuda. Disponível no site [vakinha.com.br](https://www.vakinha.com.br/). O sistema possibilita que qualquer pessoa que queira receber doações para benefício próprio ou de outros possa criar uma campanha, e por outro lado também pode-se fazer doações para campanhas existentes.  
+Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhante ao sistema Ajude Quem Ajuda. Disponível no site [vakinha.com.br](https://www.vakinha.com.br/). O sistema possibilita que qualquer pessoa que queira receber doações para benefício próprio ou de outros possa criar uma campanha, e por outro lado também pode-se fazer doações para campanhas existentes.  
   
 **Alguns diferenciais entre os sistemas**  
-* O sistema AjudeQuemAjuda não possuirá a funcionalidade de receber doações financeiras para destinar à campanha escolhida. Porém não cobrará nenhum valor para a utilização do sistema. O Vakinha possui uma taxa de 6,4% + R$ 0,50 para cada doação que a pessoa recebe. Este valor é descontado automaticamente. Há também outra taxa de R$ 5,00 para quando a pessoa realizar o saque para a conta bancária.  
+* O sistema Ajude Quem Ajuda não possuirá a funcionalidade de receber doações financeiras para destinar à campanha escolhida. Porém não cobrará nenhum valor para a utilização do sistema. O Vakinha possui uma taxa de 6,4% + R$ 0,50 para cada doação que a pessoa recebe. Este valor é descontado automaticamente. Há também outra taxa de R$ 5,00 para quando a pessoa realizar o saque para a conta bancária.  
   
-* O sistema AjudeQuemAjuda possuirá cadastro de entidades filantrópicas. Estas entidades poderão cadastrar quantas campanhas diferentes necessitarem. Para as campanhas cadastradas poderá ser criada também, eventos relacionados para a entrega do que foi arrecadada. O sistema Vakinha não possui cadastro de eventos.  
+* O sistema Ajude Quem Ajuda possuirá cadastro de entidades filantrópicas. Estas entidades poderão cadastrar quantas campanhas diferentes necessitarem. Para as campanhas cadastradas poderá ser criada também, eventos relacionados para a entrega do que foi arrecadada. O sistema Vakinha não possui cadastro de eventos.  
   
-* O sistema AjudeQuemAjuda fará uma pesquisa sobre as entidades filantrópicas para liberar seu cadastro e liberar para que possam cadastrar campanhas e eventos. Será um estudo manual e minucioso sobre a responsabilidade e veracidade do intuito da entidade com relação à filantropia e não à benefícios financeiros próprios. O sistema comparado não possui restrição de cadastro.  
+* O sistema Ajude Quem Ajuda fará uma pesquisa sobre as entidades filantrópicas para liberar seu cadastro e liberar para que possam cadastrar campanhas e eventos. Será um estudo manual e minucioso sobre a responsabilidade e veracidade do intuito da entidade com relação à filantropia e não à benefícios financeiros próprios. O sistema comparado não possui restrição de cadastro.  
   
 ***  
    
