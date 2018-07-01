@@ -45,7 +45,7 @@ A seguir serão listados os objetivos específicos do projeto.
 * Estudar sobre autenticação com redes sociais  
 * Estudar sobre interação com redes sociais  
 * Estudar api do google maps
-* Modelar layout do Sistema  
+* **Modelar layout do Sistema**  
 * Programar telas e funcionalidades do sistema  
 * **Implementar autenticação do usuário**  
 * **Implementar o crud das entidades**  
