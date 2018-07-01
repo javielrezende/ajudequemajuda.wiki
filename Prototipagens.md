@@ -60,6 +60,9 @@
   
 ### **Telas mostradas quando a entidade estiver logada no sistema.**  
   
+* A tela a seguir mostrará a entidade logada em sua pagina principal disponibilizando número de usuários cadastrados que curtiram a entidade pelo sistema e que efetuaram algum comentário após doar.  
+![Index - Entidades](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Entidade%20logada/1%20-%20Index.png)  
+  
 * Quando a entidade clicar em criar campanha  
 ![Criar campanha](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Telas/Entidade%20logada/2%20-%20Campanha%20-%20Criar.png)  
   
