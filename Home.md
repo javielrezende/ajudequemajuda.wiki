@@ -89,7 +89,7 @@ Os requisitos funcionais serão:
    O sistema permitirá que entidades cadastrem, editem e excluam eventos para entrega de algum benefício ao próximo  
 * Possibilitar que campanhas possam ter data para fim ou serem contínuas  
    O sistema possibilitará que cadastre campanhas sem data final ou com previsão de término  
-* Apresentar informações referentes às entidades filantrópicas e suas campanhas  
+* Apresentar informações referentes às entidades filantrópicas, suas campanhas e seus eventos  
    O sistema mostrará as informações de todas as entidades cadastradas e também suas campanhas  
 * Possibilitar que o usuário indique o que doou, a quantidade e para qual a campanha  
    O usuário poderá informar ao sistema sua doação  
@@ -108,20 +108,22 @@ Os requisitos funcionais serão:
 * Disponibilizar o mapa de Pelotas com as entidades cadastradas  
    Os usuários do sistema poderão ver o mapa de Pelotas com as entidades cadastradas  
 * Disponibilizar galeria de imagens com doações recebidas  
-   As entidades poderão enviar fotos de doações recebidas para o sistema  
+   As entidades poderão enviar fotos de doações recebidas  
+* Disponibilizar galeria de imagens para os eventos  
+   As entidades poderão enviar fotos dos eventos ocorridos  
   
 ### Requisitos Não-Funcionais  
 Os requisitos não-funcionais serão:  
   
 * Sistema precisará de acesso à internet  
 * Apenas o administrador do sistema e as entidades filantrópicas poderão gerar relatórios  
-* Apenas o administrador poderá criar e excluir o cadastro de entidades  
-* Visitantes sem cadastro poderão solicitar a abertura de cadastro como entidade  
-* Usuário ao marcar interesse na campanha terá informações na tela inicial  
-* O usuário poderão curtir e fazer comentários sobre entidades após receber a confirmação da doação  
+* Apenas o administrador poderá liberar cadastro de novas entidades e excluí-las  
+* Visitantes sem cadastro poderão solicitar o cadastro como entidade  
+* Usuário ao marcar interesse na campanha terá a mesma na tela inicial  
+* Os usuários somente poderão fazer comentários sobre entidades após doar e receber a confirmação de sua doação  
 * Usuário poderá optar por não receber e-mail sobre campanhas  
 * Usará api do Google Maps  
-* Colocar as necessidades urgentes das entidades como destaque  
+* Colocar as necessidades urgentes das campanhas das entidades como destaque  
 * A interface deverá ser fácil de ser entendida pelo usuário  
   
 ***  
