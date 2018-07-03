@@ -59,6 +59,65 @@ A seguir serão listados os objetivos específicos do projeto.
   
 ***  
   
+## Referencial Teórico  
+Esta seção mostrará o referencial teórico utilizado para fundamentar a ideia do trabalho.  
+  
+### Doação e filantropia  
+Doar, segundo alguns dicionários, é transferir algo gratuitamente a outra pessoa, fazer doação de algo, entregar-se, fazer uma transferência legal de bens ou benefícios, oferecer, entregar a posse de alguma pessoa, ofertar gratuitamente alguma coisa a alguém, entre outros sinônimos.
+  
+Já filantropia, conforme alguns dicionários, significa amor à humanidade, beneficência, caridade e desprendimento, entre outros.
+  
+Palavras diferentes onde seus significados são muito próximos e se complementam na busca de ajudar o próximo.
+  
+Pesquisa produzida pela fundação britânica Charities Aid Foundation, o The World Giving Index avalia 135 países onde o assunto é filantropia. Elegem os vinte países mais generosos do mundo.	Construído com dados levantados pela consultoria Gallup na World Poll, na qual os cidadãos de 160 países respondem mais de 100 perguntas sobre diferentes temas. Com as informações obtidas, tem-se três categorias: a percentagem mensal de pessoas que costumam ajudar estranhos, a percentagem que doa dinheiro para instituições de caridade e a percentagem que dedica algum tempo para o voluntariado. O Brasil não faz parte do grupo dos mais caridosos.
+  
+Ranking dos Países mais generosos do mundo obtidos em 2016:  
+1º - Mianmar  
+2º - Estados Unidos  
+3º - Irlanda  
+4º - Nova Zelândia  
+5º - Austrália  
+
+De acordo com Paiva Netto, diretor-presidente da LBV, "a Caridade não é um sentimento de tolos. É uma estratégia de Deus, que estabelece nos corações a condição ideal para que se trabalhe, governe, empresarie, administre, pregue, exerça a Ciência, elabore a Filosofia e se viva, com espírito de Generosidade, a Religião".
+  
+O exemplo de um cidadão australiano chamado James Harrison mostra que uma doação pode se tornar bastante significativa. Quando tinha 14 anos necessitou de uma transfusão de sangue durante uma cirurgia no pulmão. Quando tornou-se maior de idade decidiu tornar-se um doador de sangue.
+O que se tornou uma curiosidade nesse fato é que descobriram um anticorpo incomum no sangue dele, capaz de impedir que crianças nascessem com danos cerebrais ou mulheres sofressem abortos por causa de uma doença chamada Rhesus(Surge da incompatibilidade dos fatores sanguíneos da mãe e da criança, onde o dela é Rh negativo e do bebê é Rh positivo). Hoje, na terceira idade, James salvou a vida de seu próprio neto e a vida de mais de dois milhões de bebês.
+  
+O que for feito pelo próximo ajuda muito. Seja fazendo doação de sangue, de medula óssea, de alimentos, de roupas, de cabelos e das inúmeras maneiras que existem de ajudar.
+  
+### Sistema Semelhante  
+Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhante ao sistema Ajude Quem Ajuda. Disponível no site [vakinha.com.br](https://www.vakinha.com.br/). O sistema possibilita que qualquer pessoa que queira receber doações para benefício próprio ou de outros possa criar uma campanha, e por outro lado também pode-se fazer doações para campanhas existentes.  
+  
+**Alguns diferenciais entre os sistemas**  
+* O sistema Ajude Quem Ajuda não possuirá a funcionalidade de receber doações financeiras para destinar à campanha escolhida. Porém não cobrará nenhum valor para a utilização do sistema. O Vakinha possui uma taxa de 6,4% + R$ 0,50 para cada doação que a pessoa recebe. Este valor é descontado automaticamente. Há também outra taxa de R$ 5,00 para quando a pessoa realizar o saque para a conta bancária.  
+  
+* O sistema Ajude Quem Ajuda possuirá cadastro de entidades filantrópicas. Estas entidades poderão cadastrar quantas campanhas diferentes necessitarem. Para as campanhas cadastradas poderá ser criada também, eventos relacionados para a entrega do que foi arrecadada. O sistema Vakinha não possui cadastro de eventos.  
+  
+* O sistema Ajude Quem Ajuda fará uma pesquisa sobre as entidades filantrópicas para liberar seu cadastro e liberar para que possam cadastrar campanhas e eventos. Será um estudo manual e minucioso sobre a responsabilidade e veracidade do intuito da entidade com relação à filantropia e não à benefícios financeiros próprios. O sistema comparado não possui restrição de cadastro.  
+  
+***  
+  
+## Tecnologias  
+As tecnologias utilizadas no sistema serão listadas a seguir.  
+
+* Framework PHP Back-end [Laravel](https://laravel.com/)  
+* Framework Front-end [Bootstrap](https://getbootstrap.com/)  
+* Biblioteca JS [jQuery](https://jquery.com/)  
+* Pré-processador de CSS [Sass](https://sass-lang.com/)  
+* Banco de dados [MySQL](https://www.mysql.com/)
+* Integração contínua com [Travis CI](https://travis-ci.org/)  
+* Deploy com [Heroku](https://www.heroku.com/)  
+
+![Laravel](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/laravel.png)
+![Bootstrap](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/bootstrap.png)
+![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/jquery.png)
+![Sass](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/sass.png)
+![MySQL](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/mysql.png)
+![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/TravisCI.png)
+![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/heroku.png)
+  
+***  
+  
 ## Diagrama de Casos de Uso  
 A seguir será mostrado o diagrama de casas de uso.  
   
@@ -128,44 +187,6 @@ Os requisitos não-funcionais serão:
   
 ***  
   
-## Referencial Teórico  
-Esta seção mostrará o referencial teórico utilizado para fundamentar a ideia do trabalho.  
-  
-### Doação e filantropia  
-Doar, segundo alguns dicionários, é transferir algo gratuitamente a outra pessoa, fazer doação de algo, entregar-se, fazer uma transferência legal de bens ou benefícios, oferecer, entregar a posse de alguma pessoa, ofertar gratuitamente alguma coisa a alguém, entre outros sinônimos.
-  
-Já filantropia, conforme alguns dicionários, significa amor à humanidade, beneficência, caridade e desprendimento, entre outros.
-  
-Palavras diferentes onde seus significados são muito próximos e se complementam na busca de ajudar o próximo.
-  
-Pesquisa produzida pela fundação britânica Charities Aid Foundation, o The World Giving Index avalia 135 países onde o assunto é filantropia. Elegem os vinte países mais generosos do mundo.	Construído com dados levantados pela consultoria Gallup na World Poll, na qual os cidadãos de 160 países respondem mais de 100 perguntas sobre diferentes temas. Com as informações obtidas, tem-se três categorias: a percentagem mensal de pessoas que costumam ajudar estranhos, a percentagem que doa dinheiro para instituições de caridade e a percentagem que dedica algum tempo para o voluntariado. O Brasil não faz parte do grupo dos mais caridosos.
-  
-Ranking dos Países mais generosos do mundo obtidos em 2016:  
-1º - Mianmar  
-2º - Estados Unidos  
-3º - Irlanda  
-4º - Nova Zelândia  
-5º - Austrália  
-
-De acordo com Paiva Netto, diretor-presidente da LBV, "a Caridade não é um sentimento de tolos. É uma estratégia de Deus, que estabelece nos corações a condição ideal para que se trabalhe, governe, empresarie, administre, pregue, exerça a Ciência, elabore a Filosofia e se viva, com espírito de Generosidade, a Religião".
-  
-O exemplo de um cidadão australiano chamado James Harrison mostra que uma doação pode se tornar bastante significativa. Quando tinha 14 anos necessitou de uma transfusão de sangue durante uma cirurgia no pulmão. Quando tornou-se maior de idade decidiu tornar-se um doador de sangue.
-O que se tornou uma curiosidade nesse fato é que descobriram um anticorpo incomum no sangue dele, capaz de impedir que crianças nascessem com danos cerebrais ou mulheres sofressem abortos por causa de uma doença chamada Rhesus(Surge da incompatibilidade dos fatores sanguíneos da mãe e da criança, onde o dela é Rh negativo e do bebê é Rh positivo). Hoje, na terceira idade, James salvou a vida de seu próprio neto e a vida de mais de dois milhões de bebês.
-  
-O que for feito pelo próximo ajuda muito. Seja fazendo doação de sangue, de medula óssea, de alimentos, de roupas, de cabelos e das inúmeras maneiras que existem de ajudar.
-  
-### Sistema Semelhante  
-Foi realizado uma pesquisa de um sistema de doações chamado Vakinha, semelhante ao sistema Ajude Quem Ajuda. Disponível no site [vakinha.com.br](https://www.vakinha.com.br/). O sistema possibilita que qualquer pessoa que queira receber doações para benefício próprio ou de outros possa criar uma campanha, e por outro lado também pode-se fazer doações para campanhas existentes.  
-  
-**Alguns diferenciais entre os sistemas**  
-* O sistema Ajude Quem Ajuda não possuirá a funcionalidade de receber doações financeiras para destinar à campanha escolhida. Porém não cobrará nenhum valor para a utilização do sistema. O Vakinha possui uma taxa de 6,4% + R$ 0,50 para cada doação que a pessoa recebe. Este valor é descontado automaticamente. Há também outra taxa de R$ 5,00 para quando a pessoa realizar o saque para a conta bancária.  
-  
-* O sistema Ajude Quem Ajuda possuirá cadastro de entidades filantrópicas. Estas entidades poderão cadastrar quantas campanhas diferentes necessitarem. Para as campanhas cadastradas poderá ser criada também, eventos relacionados para a entrega do que foi arrecadada. O sistema Vakinha não possui cadastro de eventos.  
-  
-* O sistema Ajude Quem Ajuda fará uma pesquisa sobre as entidades filantrópicas para liberar seu cadastro e liberar para que possam cadastrar campanhas e eventos. Será um estudo manual e minucioso sobre a responsabilidade e veracidade do intuito da entidade com relação à filantropia e não à benefícios financeiros próprios. O sistema comparado não possui restrição de cadastro.  
-  
-***  
-   
 ## Telas do sistema  
 Nesta seção a prototipagem das telas serão mostradas.  
     
@@ -184,45 +205,6 @@ E-mail: gustavodstefani@gmail.com
 Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)  
   
 [Demais prototipagens](https://github.com/javielrezende/ajudequemajuda/wiki/Prototipagens)  
-  
-***  
-    
-
-  
-## Tecnologias  
-As tecnologias utilizadas no sistema serão listadas a seguir.  
-
-* Framework PHP Back-end [Laravel](https://laravel.com/)  
-* Framework Front-end [Bootstrap](https://getbootstrap.com/)  
-* Biblioteca JS [jQuery](https://jquery.com/)  
-* Pré-processador de CSS [Sass](https://sass-lang.com/)  
-* Banco de dados [MySQL](https://www.mysql.com/)
-* Integração contínua com [Travis CI](https://travis-ci.org/)  
-* Deploy com [Heroku](https://www.heroku.com/)  
-
-![Laravel](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/laravel.png)
-![Bootstrap](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/bootstrap.png)
-![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/jquery.png)
-![Sass](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/sass.png)
-![MySQL](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/mysql.png)
-![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/TravisCI.png)
-![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/heroku.png)
-  
-***  
-  
-## Links úteis  
-Neste tópico serão listados os links que foram utilizados para pesquisas para o trabalho.  
-  
-* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
-* https://oglobo.globo.com/rio/bairros/projetos-sociais-sofrem-com-falta-de-doacoes-de-voluntarios-19530525  
-* https://www.uai.com.br/app/noticia/saude/2015/12/20/noticias-saude,186536/conheca-historias-de-quem-se-dedica-a-doacao-sem-esperar-recompensas.shtml  
-* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
-* http://www.ipe.org.br/doe/por-que-doar  
-* https://www.lbv.org/doacao/doar-o-que-e  
-* https://www.dicio.com.br/  
-* https://dicionariodoaurelio.com/  
-* http://portalbebes.net/doenca-de-rhesus/  
-* https://exame.abril.com.br/mundo/os-20-paises-mais-generosos-do-mundo/  
   
 ***  
   
@@ -251,8 +233,24 @@ Neste tópico serão listados os links que foram utilizados para pesquisas para 
 | Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Programar interação com redes sociais            |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Programar api do google maps                     |     |     |     |     |     |     |     |  O  |  O  |     |  
-
+  
 Legenda:  
 * X -> Concluído  
 * O -> Em andamento / Previsto  
 * ! -> Atrasado  
+  
+***  
+  
+## Links úteis  
+Neste tópico serão listados os links que foram utilizados para pesquisas para o trabalho.  
+  
+* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
+* https://oglobo.globo.com/rio/bairros/projetos-sociais-sofrem-com-falta-de-doacoes-de-voluntarios-19530525  
+* https://www.uai.com.br/app/noticia/saude/2015/12/20/noticias-saude,186536/conheca-historias-de-quem-se-dedica-a-doacao-sem-esperar-recompensas.shtml  
+* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
+* http://www.ipe.org.br/doe/por-que-doar  
+* https://www.lbv.org/doacao/doar-o-que-e  
+* https://www.dicio.com.br/  
+* https://dicionariodoaurelio.com/  
+* http://portalbebes.net/doenca-de-rhesus/  
+* https://exame.abril.com.br/mundo/os-20-paises-mais-generosos-do-mundo/  
