@@ -196,6 +196,7 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 * Framework Front-end [Bootstrap](https://getbootstrap.com/)  
 * Biblioteca JS [jQuery](https://jquery.com/)  
 * Pré-processador de CSS [Sass](https://sass-lang.com/)  
+* Banco de dados [MySQL](https://www.mysql.com/)
 * Integração contínua com [Travis CI](https://travis-ci.org/)  
 * Deploy com [Heroku](https://www.heroku.com/)  
 
@@ -203,6 +204,7 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 ![Bootstrap](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/bootstrap.png)
 ![jQuery](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/jquery.png)
 ![Sass](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/sass.png)
+![MySQL](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/mysql.png)
 ![Travis CI](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/TravisCI.png)
 ![Heroku](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Tecnologias/redimensionado/heroku.png)
   
