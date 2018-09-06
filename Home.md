@@ -217,7 +217,7 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 | Integrar com Travis CI                           |     |  X  |     |     |     |     |     |     |     |     |  
 | Integrar com o Heroku                            |     |  X  |     |     |     |     |     |     |     |     |  
 | Modelar diagrama ER                              |     |  O  |  X  |     |     |     |     |     |     |     |  
-| Estudar controles de acesso                      |     |     |     |     |  O  |  O  |  !  |     |     |     |  
+| Estudar controles de acesso                      |     |     |     |     |  O  |  O  |  O  |     |     |     |  
 | Escrever artigo                                  |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
@@ -229,7 +229,7 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 | Implementar o crud dos usuários                  |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Implementar o crud de campanhas                  |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Implementar o crud de eventos                    |     |     |  O  |  X  |     |     |     |     |     |     |  
-| Programar controles de acesso                    |     |     |     |     |  O  |  O  |  !  |     |     |     |  
+| Programar controles de acesso                    |     |     |     |     |  O  |  O  |  O  |     |     |     |  
 | Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Programar interação com redes sociais            |     |     |     |     |     |  O  |  O  |  O  |     |     |  
 | Programar api do google maps                     |     |     |     |     |     |     |     |  O  |  O  |     |  
