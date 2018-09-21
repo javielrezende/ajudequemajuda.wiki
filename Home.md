@@ -30,7 +30,7 @@ A partir das necessidades apontadas, surgiu a proposta do **Sistema Ajude Quem A
 Esta seção irá abordar o Objetivo Geral e os Objetivos Específicos.  
   
 ### Objetivo Geral  
-O objetivo geral do trabalho é desenvolver um sistema que irá cadastrar indivíduos, grupos e entidades filantrópicas de modo que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
+O objetivo geral do trabalho é desenvolver um sistema integrada as Redes Sociais que irá cadastrar indivíduos, grupos e entidades filantrópicas de modo que suas necessidades se tornem mais visíveis captando mais recursos para as doações.  
 
 ### Objetivos Específicos  
 A seguir serão listados os objetivos específicos do projeto.  
