@@ -123,6 +123,9 @@ A seguir será mostrado o diagrama de casas de uso.
   
 ![Caso de uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Casos%20de%20uso/casoUso2.png)
   
+### Observações sobre os atores dos casos de uso  
+O diagrama está dividido em três atores: Administrador, usuários (que são os doadores do sistema) e as entidades (que recebem as doações). O diagrama mostra o que o cada ator terá a habilidade de fazer dentro do sistema.  
+  
 ***  
   
 ## Diagrama ER  
@@ -130,20 +133,29 @@ A seguir será mostrado o diagrama entidade relacionamento.
   
 ![ER](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/ER/er3_png.png)
   
-### Observações sobre o Diagrama ER  
+### Observações sobre as principais tabelas do Diagrama ER  
 **Tabela "users"**  
 Tabela que refere-se ao administrador do sistema, às entidades que recebem as doações e usuários que efetuam doações. Os três níveis de usuários diferem-se na tabela no campo "função", onde cada um tem seu próprio valor.  
 Quando o usuário se cadastra como entidade, o campo "solicitacao_entidade" é marcado automaticamente pela regra de negócio e informa ao administrador que possui um cadastro de entidade requerida.  
 O campo status é utilizado para liberar acesso às entidades, já que é o administrador que faz este papel, e serve também para listar todos os usuários do sistema no lado administrativo. Caso algum registro precise ser deletado, este campo somente é desmarcado e o registro fica disponível no banco de dados para futuras pesquisas, caso necessário.  
   
 **Tabela "user_user_curtida_comentarios"**  
-Esta tabela é utilizada para fazer um relacionamento de muitos para muitos com a própria tabela. Fará os registros das curtidas entre usuários e entidades, dos comentários na página das entidades e de possíveis denúncias das entidades.  
+Esta tabela é utilizada para se auto-relacionar. Fará os registros das curtidas entre usuários e entidades, dos comentários na página das entidades e de possíveis denúncias das entidades.  
   
 **Tabela "user_campanha_curtida_interesses"**  
-Esta tabela é utilizada para fazer um relacionamento de muitos para muitos entre os usuários e as campanhas. Fará os registros das curtidas e interesses entre usuários e campanhas.  
+Esta tabela é utilizada para relacionar os usuários e as campanhas. Fará os registros das curtidas e interesses entre os mesmos.  
   
-**Tabela "user_campanha_curtida_interesses"**  
+**Tabela "campanhas"**  
+Tabela que registrará as campanhas. Esta tabela possui os campos de data podendo ser nulos, caso esta seja uma campanha permanente da entidade, sem data final para acabar.  
+  
+**Tabela "doacoes"**  
+Tabela que registrará todas as doações do sistema. Possui um campo chamado "confirmação" que serve para indicar que a entidade confirmou o recebimento real da doação, que pela regra de negócios, possibilita que o usuário possa comentar sobre a entidade.  
 
+**Tabela "itens"**  
+Utilizada para registrar as informações sobre as necessidades das campanhas e o que foi doado na tabela "doacoes". Para se relacionar com a tabela campanha e com a tabela "doacoes" possui uma tabela "pivot" para cada uma delas.  
+
+**Tabela "eventos"**  
+Tabela que registra as informações sobre os eventos que cada entidade criar, relacionada com a campanha que faz parte. Os campos data e hora foram separados para melhor serem trabalhados no front-end da aplicação.
   
 ***  
   
