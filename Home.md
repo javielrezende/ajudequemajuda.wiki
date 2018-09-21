@@ -130,6 +130,21 @@ A seguir será mostrado o diagrama entidade relacionamento.
   
 ![ER](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/ER/er3_png.png)
   
+### Observações sobre o Diagrama ER  
+**Tabela "users"**  
+Tabela que refere-se ao administrador do sistema, às entidades que recebem as doações e usuários que efetuam doações. Os três níveis de usuários diferem-se na tabela no campo "função", onde cada um tem seu próprio valor.  
+Quando o usuário se cadastra como entidade, o campo "solicitacao_entidade" é marcado automaticamente pela regra de negócio e informa ao administrador que possui um cadastro de entidade requerida.  
+O campo status é utilizado para liberar acesso às entidades, já que é o administrador que faz este papel, e serve também para listar todos os usuários do sistema no lado administrativo. Caso algum registro precise ser deletado, este campo somente é desmarcado e o registro fica disponível no banco de dados para futuras pesquisas, caso necessário.  
+  
+**Tabela "user_user_curtida_comentarios"**  
+Esta tabela é utilizada para fazer um relacionamento de muitos para muitos com a própria tabela. Fará os registros das curtidas entre usuários e entidades, dos comentários na página das entidades e de possíveis denúncias das entidades.  
+  
+**Tabela "user_campanha_curtida_interesses"**  
+Esta tabela é utilizada para fazer um relacionamento de muitos para muitos entre os usuários e as campanhas. Fará os registros das curtidas e interesses entre usuários e campanhas.  
+  
+**Tabela "user_campanha_curtida_interesses"**  
+
+  
 ***  
   
 ## Levantamento de Requisitos  
@@ -217,11 +232,11 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 | Integrar com Travis CI                           |     |  X  |     |     |     |     |     |     |     |     |  
 | Integrar com o Heroku                            |     |  X  |     |     |     |     |     |     |     |     |  
 | Modelar diagrama ER                              |     |  O  |  X  |     |     |     |     |     |     |     |  
-| Estudar controles de acesso                      |     |     |     |     |  O  |  O  |  O  |     |     |     |  
+| Estudar controles de acesso                      |     |     |     |     |  O  |  O  |  X  |     |     |     |  
 | Escrever artigo                                  |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  
-| Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  O  |  O  |     |     |  
-| Estudar interação com redes sociais              |     |     |     |     |     |  O  |  O  |  O  |     |     |  
-| Estudar api do google maps                       |     |     |     |     |     |     |     |  O  |  O  |     |  
+| Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  X  |     |     |     |  
+| Estudar interação com redes sociais              |     |     |     |     |     |  O  |  X  |     |     |     |  
+| Estudar api do google maps                       |     |     |     |     |     |     |  O  |  O  |  O  |     |  
 | Modelar layout do sistema                        |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
 | Implementar autenticação do usuário              |     |     |  X  |     |     |     |     |     |     |     |  
@@ -229,9 +244,9 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 | Implementar o crud dos usuários                  |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Implementar o crud de campanhas                  |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Implementar o crud de eventos                    |     |     |  O  |  X  |     |     |     |     |     |     |  
-| Programar controles de acesso                    |     |     |     |     |  O  |  O  |  O  |     |     |     |  
-| Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  O  |  O  |     |     |  
-| Programar interação com redes sociais            |     |     |     |     |     |  O  |  O  |  O  |     |     |  
+| Programar controles de acesso                    |     |     |     |     |  O  |  O  |  X  |     |     |     |  
+| Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  X  |     |     |     |  
+| Programar interação com redes sociais            |     |     |     |     |     |  O  |  X  |     |     |     |  
 | Programar api do google maps                     |     |     |     |     |     |     |     |  O  |  O  |     |  
   
 Legenda:  
