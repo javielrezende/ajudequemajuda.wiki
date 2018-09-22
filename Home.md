@@ -121,7 +121,7 @@ As tecnologias utilizadas no sistema serão listadas a seguir.
 ## Diagrama de Casos de Uso  
 A seguir será mostrado o diagrama de casas de uso.  
   
-![Caso de uso](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/Casos%20de%20uso/casoUso2.png)
+![Diagrama de casos de uso](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Casos%20de%20uso/casoUso2.png)
   
 ### Observações sobre os atores dos casos de uso  
 O diagrama está dividido em três atores: Administrador, usuários (que são os doadores do sistema) e as entidades (que recebem as doações). O diagrama mostra o que o cada ator terá a habilidade de fazer dentro do sistema.  
@@ -131,7 +131,7 @@ O diagrama está dividido em três atores: Administrador, usuários (que são os
 ## Diagrama ER  
 A seguir será mostrado o diagrama entidade relacionamento.  
   
-![ER](https://github.com/javielrezende/ajudequemajuda/blob/master/arquivos/ER/er3_png.png)
+![Diagrama ER](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/ER/er3_png.png)
   
 ### Observações sobre as principais tabelas do Diagrama ER  
 **Tabela "users"**  
