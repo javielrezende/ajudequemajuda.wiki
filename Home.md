@@ -15,6 +15,9 @@ javielrezende@gmail.com
 ## Orientador  
 Professor Mestre Angelo Gonçalves da Luz  
   
+## Co-orientador  
+Professor Doutor Edécio Fernando Iepsen  
+  
 ***  
   
 ## Motivação / Justificativa  
