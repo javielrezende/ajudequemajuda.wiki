@@ -40,10 +40,10 @@ A seguir serão listados os objetivos específicos do projeto.
 * **Integrar com Travis CI**  
 * **Integrar com o Heroku**  
 * **Modelar diagrama ER**  
-* Estudar sobre controles de acesso  
+* **Estudar sobre controles de acesso**  
 * Escrever artigo  
-* Estudar sobre autenticação com redes sociais  
-* Estudar sobre interação com redes sociais  
+* **Estudar sobre autenticação com redes sociais**  
+* **Estudar sobre interação com redes sociais**  
 * Estudar api do google maps
 * **Modelar layout do Sistema**  
 * Programar telas e funcionalidades do sistema  
@@ -52,9 +52,9 @@ A seguir serão listados os objetivos específicos do projeto.
 * **Implementar o crud dos usuários**  
 * **Implementar o crud de campanhas**  
 * **Implementar o crud de eventos**  
-* Programar controles de acesso  
-* Programar autenticação com redes sociais  
-* Programar interação com redes sociais  
+* **Programar controles de acesso**  
+* **Programar autenticação com redes sociais**  
+* **Programar interação com redes sociais**  
 * Programar api do Google maps  
   
 ***  
