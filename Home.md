@@ -184,8 +184,8 @@ Os requisitos funcionais serão:
    O usuário poderá informar ao sistema sua doação  
 * Possibilitar que a entidade receba informações de recebimento de doações e marque como fidedigna  
    A entidade receberá uma mensagem de recebimento de doações e poderá marcar como verdadeira ou não  
-* Disponibilizar a possibilidade de compartilhar e curtir a campanha no Facebook  
-   Tanto o usuário quanto as entidades poderão compartilhar e curtir as campanhas no Facebook  
+* Disponibilizar a possibilidade de compartilhar a campanha no Facebook  
+   Tanto o usuário quanto as entidades poderão compartilhar as campanhas no Facebook  
 * Enviar informações da campanha via e-mail  
    As entidades poderão enviar campanhas para usuários cadastrados  
 * Possibilitar que o usuário marque interesse na campanha  
