@@ -214,6 +214,7 @@ Os requisitos não-funcionais serão:
 * Usará api do Google Maps  
 * Colocar as necessidades urgentes das campanhas das entidades como destaque  
 * A interface deverá ser fácil de ser entendida pelo usuário  
+* Usar API ViaCEP para auxiliar em formulários  
   
 ***  
   
