@@ -44,12 +44,12 @@ A seguir serão listados os objetivos específicos do projeto.
 * **Integrar com o Heroku**  
 * **Modelar diagrama ER**  
 * **Estudar sobre controles de acesso**  
-* Escrever artigo  
+* **Escrever artigo**  
 * **Estudar sobre autenticação com redes sociais**  
 * **Estudar sobre interação com redes sociais**  
 * Estudar api do google maps
 * **Modelar layout do Sistema**  
-* Programar telas e funcionalidades do sistema  
+* **Programar telas e funcionalidades do sistema**  
 * **Implementar autenticação do usuário**  
 * **Implementar o crud das entidades**  
 * **Implementar o crud dos usuários**  
@@ -85,6 +85,8 @@ De acordo com Paiva Netto, diretor-presidente da LBV, "a Caridade não é um sen
   
 O exemplo de um cidadão australiano chamado James Harrison mostra que uma doação pode se tornar bastante significativa. Quando tinha 14 anos necessitou de uma transfusão de sangue durante uma cirurgia no pulmão. Quando tornou-se maior de idade decidiu tornar-se um doador de sangue.
 O que se tornou uma curiosidade nesse fato é que descobriram um anticorpo incomum no sangue dele, capaz de impedir que crianças nascessem com danos cerebrais ou mulheres sofressem abortos por causa de uma doença chamada Rhesus(Surge da incompatibilidade dos fatores sanguíneos da mãe e da criança, onde o dela é Rh negativo e do bebê é Rh positivo). Hoje, na terceira idade, James salvou a vida de seu próprio neto e a vida de mais de dois milhões de bebês.
+
+As redes sociais são uma forma de disseminação de conteúdos em grande escala. Um estudo realizado pela agência (We Are Social) e pela plataforma Hootsuite mostra que mais de 130 milhões de brasileiros utilizam as redes sociais e gastam, em média, três horas do dia navegando nelas. De acordo com estes dados, a utilização das redes sociais para divulgação de qualquer conteúdo, seja ele filantrópico ou não, é uma forma prática de atingir um grande público.  
   
 O que for feito pelo próximo ajuda muito. Seja fazendo doação de sangue, de medula óssea, de alimentos, de roupas, de cabelos e das inúmeras maneiras que existem de ajudar.
   
@@ -127,38 +129,34 @@ A seguir será mostrado o diagrama de casas de uso.
 ![Diagrama de casos de uso](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/Casos%20de%20uso/casoUso2.png)
   
 ### Observações sobre os atores dos casos de uso  
-O diagrama está dividido em três atores: Administrador, usuários (que são os doadores do sistema) e as entidades (que recebem as doações). O diagrama mostra o que o cada ator terá a habilidade de fazer dentro do sistema.  
+Os usuários que ainda **não estão logados** poderão solicitar cadastro como entidade e criar seu cadastro como usuário. Usuários não logados poderão compartilhar as entidades e suas campanhas no Facebook. Os **usuários logados** poderão: curtir e marcar interesse em campanhas, efetuar doações, curtir e comentar sobre as entidades. Poderá também editar e excluir seu próprio cadastro. **As entidades** poderão: Criar, editar e deletar campanhas e eventos, enviar e-mails para usuários que seguem alguma de suas campanhas, cadastrar imagens de campanhas e eventos. Também poderão gerar relatórios, editar seu cadastro e solicitar para o administrador a sua exclusão. **O administrador** poderá realizar todas as atividades que as entidades realizam, com exceção de compartilhar entidades e campanhas no Facebook. Poderá também criar,
+editar e excluir cadastro de usuários. Somente o administrador poderá liberar e excluir o
+cadastro de uma entidade.  
   
 ***  
   
 ## Diagrama ER  
 A seguir será mostrado o diagrama entidade relacionamento.  
   
-![Diagrama ER](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/ER/er3_png.png)
+![Diagrama ER](https://github.com/javielrezende/ajudequemajuda/blob/dev/arquivos/ER/NovoER2.png)
   
 ### Observações sobre as principais tabelas do Diagrama ER  
-**Tabela "users"**  
-Tabela que refere-se ao administrador do sistema, às entidades que recebem as doações e usuários que efetuam doações. Os três níveis de usuários diferem-se na tabela no campo "função", onde cada um tem seu próprio valor.  
-Quando o usuário se cadastra como entidade, o campo "solicitacao_entidade" é marcado automaticamente pela regra de negócio e informa ao administrador que possui um cadastro de entidade requerida.  
-O campo status é utilizado para liberar acesso às entidades, já que é o administrador que faz este papel, e serve também para listar todos os usuários do sistema no lado administrativo. Caso algum registro precise ser deletado, este campo somente é desmarcado e o registro fica disponível no banco de dados para futuras pesquisas, caso necessário.  
-  
-**Tabela "user_user_curtida_comentarios"**  
-Esta tabela é utilizada para se auto-relacionar. Fará os registros das curtidas entre usuários e entidades, dos comentários na página das entidades e de possíveis denúncias das entidades.  
-  
-**Tabela "user_campanha_curtida_interesses"**  
-Esta tabela é utilizada para relacionar os usuários e as campanhas. Fará os registros das curtidas e interesses entre os mesmos.  
-  
-**Tabela "campanhas"**  
-Tabela que registrará as campanhas. Esta tabela possui os campos de data podendo ser nulos, caso esta seja uma campanha permanente da entidade, sem data final para acabar.  
-  
-**Tabela "doacoes"**  
-Tabela que registrará todas as doações do sistema. Possui um campo chamado "confirmação" que serve para indicar que a entidade confirmou o recebimento real da doação, que pela regra de negócios, possibilita que o usuário possa comentar sobre a entidade.  
 
-**Tabela "itens"**  
-Utilizada para registrar as informações sobre as necessidades das campanhas e o que foi doado na tabela "doacoes". Para se relacionar com a tabela campanha e com a tabela "doacoes" possui uma tabela "pivot" para cada uma delas.  
+A tabela **users** refere-se ao administrador do sistema, às entidades que recebem as doações e usuários que efetuam doações. Os três níveis de usuários diferem-se no campo ”função”, onde cada um tem seu próprio valor. O usuário receberá valor 0, a entidade o valor 1 e o administrador o valor 2. Assim se formará a regra do sistema para
+as devidas autorizações de utilização nos níveis de usuários. Quando o usuário cadastra-se como entidade, o campo ”solicitacao_entidade” é marcado automaticamente pela regra de negócio e informa ao administrador que possui um cadastro de entidade requerida. O campo status é utilizado para liberar acesso às entidades, já que é o administrador que faz
+este papel, e serve também para listar todos os usuários do sistema no lado administrativo. Caso algum registro precise ser deletado, este campo somente será desmarcado e o registro fica disponível no banco de dados para futuras pesquisas, caso necessário.  
 
-**Tabela "eventos"**  
-Tabela que registra as informações sobre os eventos que cada entidade criar, relacionada com a campanha que faz parte. Os campos data e hora foram separados para melhor serem trabalhados no front-end da aplicação.
+A tabela **user_user_curtidas** é utilizada para realizar uma auto-relação entre os usuários. Fará os registros das curtidas entre usuários e entidades. O mesmo se dará para a tabela ”user_user_comentarios”, porém utilizada para tal, como o nome da tabela sugere.  
+
+A tabela **user_campanhas** é utilizada para relacionar os usuários e as campanhas. Conhecida como tabela ”pivot” para relacionamentos de muitos para muitos. Há também duas outras tabelas para relacionamento de usuários e campanhas, porém para realizar outros registros como interesses e curtidas.  
+
+Já a tabela **campanhas** registrará os dados principais das campanhas. Esta tabela possui os campos de data podendo ser nulos, caso esta seja uma campanha permanente da entidade, sem data final para acabar. Também possui um campo de status para tornar a campanha ativa ou não e um campo de destaque para futuras implementações.  
+
+A tabela Tabela **doacoes** fará o registro de todas as doações do sistema. Possui um campo chamado ”confirmacao” que serve para indicar que a entidade confirmou o recebimento real da doação, que pela regra de negócios, possibilita que o usuário possa comentar sobre a entidade.  
+
+Para registrar as informações sobre as necessidades das campanhas e o que foi doado na tabela ”doacoes”, tem-se a tabela **itens**. Para se relacionar com a tabela ”campanha” e com a tabela ”doacoes” possui uma tabela ”pivot” para cada uma delas, sendo que no relacionamento com as campanhas possui um campo ”urgencia” para definir se algum item possui importância maior que os demais.  
+
+A tabela **eventos** será responsável por registrar as informações sobre os eventos que cada entidade criar, onde é relacionada com a campanha que faz parte. Os campos data e hora foram separados para melhor serem trabalhados no front-end da aplicação.  
   
 ***  
   
@@ -244,17 +242,17 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 |                                                  | Mar | Abr | Mai | Jun | Jul | Ago | Set | Out | Nov | Dez |  
 | :----------------------------------------------- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |  
 | Estudar linguagens de programação                |  O  |  O  |  X  |     |     |     |     |     |     |     |  
-| Atualizar o git                                  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Atualizar o git                                  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  X  |  
 | Integrar com Travis CI                           |     |  X  |     |     |     |     |     |     |     |     |  
 | Integrar com o Heroku                            |     |  X  |     |     |     |     |     |     |     |     |  
 | Modelar diagrama ER                              |     |  O  |  X  |     |     |     |     |     |     |     |  
 | Estudar controles de acesso                      |     |     |     |     |  O  |  O  |  X  |     |     |     |  
-| Escrever artigo                                  |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Escrever artigo                                  |     |     |     |     |  O  |  O  |  O  |  O  |  O  |  !  |  
 | Estudar autenticação com redes sociais           |     |     |     |     |     |  O  |  X  |     |     |     |  
 | Estudar interação com redes sociais              |     |     |     |     |     |  O  |  X  |     |     |     |  
 | Estudar api do google maps                       |     |     |     |     |     |     |  O  |  O  |  O  |     |  
 | Modelar layout do sistema                        |     |     |  O  |  X  |     |     |     |     |     |     |  
-| Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  
+| Programar as telas e funcionalidades  do sistema |     |     |  O  |  O  |  O  |  O  |  O  |  O  |  O  |  X  |  
 | Implementar autenticação do usuário              |     |     |  X  |     |     |     |     |     |     |     |  
 | Implementar o crud das entidades                 |     |     |  O  |  X  |     |     |     |     |     |     |  
 | Implementar o crud dos usuários                  |     |     |  O  |  X  |     |     |     |     |     |     |  
@@ -263,7 +261,7 @@ Behance: [Behance - Gustavo Stefani](https://www.behance.net/gustavostefani)
 | Programar controles de acesso                    |     |     |     |     |  O  |  O  |  X  |     |     |     |  
 | Programar autenticação com redes sociais         |     |     |     |     |     |  O  |  X  |     |     |     |  
 | Programar interação com redes sociais            |     |     |     |     |     |  O  |  X  |     |     |     |  
-| Programar api do google maps                     |     |     |     |     |     |     |     |  O  |  O  |     |  
+| Programar api do google maps                     |     |     |     |     |     |     |     |  O  |  O  |  !  |  
   
 Legenda:  
 * X -> Concluído  
@@ -272,16 +270,22 @@ Legenda:
   
 ***  
   
-## Links úteis  
-Neste tópico serão listados os links que foram utilizados para pesquisas para o trabalho.  
+## Referências  
+Neste tópico serão listados as referências que foram utilizados para pesquisas para o trabalho.  
   
-* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
-* https://oglobo.globo.com/rio/bairros/projetos-sociais-sofrem-com-falta-de-doacoes-de-voluntarios-19530525  
-* https://www.uai.com.br/app/noticia/saude/2015/12/20/noticias-saude,186536/conheca-historias-de-quem-se-dedica-a-doacao-sem-esperar-recompensas.shtml  
-* http://nossacausa.com/voce-sabe-o-que-e-filantropia/  
-* http://www.ipe.org.br/doe/por-que-doar  
-* https://www.lbv.org/doacao/doar-o-que-e  
-* https://www.dicio.com.br/  
-* https://dicionariodoaurelio.com/  
-* http://portalbebes.net/doenca-de-rhesus/  
-* https://exame.abril.com.br/mundo/os-20-paises-mais-generosos-do-mundo/  
+* Aurélio, D. (2017). Dicionário Aurélio. Disponível em: https://dicionariodoaurelio.com/. Acessado em: 05/10/2017.  
+* Callegari, C. (2016). Projetos sociais sofrem com a falta de doações e de voluntários. Disponível em: https://oglobo.globo.com/rio/bairros/projetos-sociais-sofrem-com-faltade-doacoes-de-voluntarios-19530525. Acessado em: 02/10/2017.  
+* Carlini, D. (2016). Doença de Rhesus. Disponível em: http://portalbebes.net/doenca-derhesus/. Acessado em: 20/10/2017.  
+* Castro, E. and Hyslop, B. (1984). HTML 5 e CSS 3. Alta Books, 7th edition.  
+* Codificar (2018). Porque o Laravel é o melhor framework PHP. Disponível em: https://codificar.com.br/blog/laravel-melhor-framework-php/. Acessado em: 16/10/2018.  
+* Dicio (2017). Dicionário Online de Português. Disponível em: https://www.dicio.com.br/. Acessado em: 05/10/2017.  
+* Iepsen, E. F. (2018). Lógica de Programação e Algorítmos com JavaScript. Novatec, 1th edition.  
+* Milani, A. (2006). MySQL - Guia do Programador. Novatec, 1th edition.  
+* Monteiro, L. (2015). Conheça histórias de quem se dedica à doação sem esperar recompensas. Disponível em: https://www.uai.com.br/app/noticia/saude/2015/12/20/noticiassaude,186536/conheca-historias-de-quem-se-dedica-a-doacao-sem-esperarrecompensas.shtml. Acessado em: 03/10/2017.  
+* Netto, P. (2016). Caridade. Disponível em: https://www.lbv.org/doacao/doar-o-que-e. Acessado em: 17/10/2017.  
+* Neves, G. (2018). Como aplicar publicidade e propaganda nas suas redes sociais. Disponível em: https://www.ecommercebrasil.com.br/artigos/aplicar-publicidadepropaganda-redes-sociais/. Acessado em: 25/11/2018.  
+* Ruic, G. (2015). Os 20 países mais generosos do mundo. Disponível em: https://exame.abril.com.br/mundo/os-20-paises-mais-generosos-do-mundo/. Acessado em: 05/10/2017.  
+* Silva, M. S. (2010). jQuery - A biblioteca do programador JavaScript. Novatec, 2th edition.  
+* Sommerville, I. (2011). Engenharia de Software. Pearson Education, 9th edition.  
+* Stori, D. (2013). Primeiros passos em PaaS com Heroku. Disponível em: https://www.devmedia.com.br/primeiros-passos-em-paas-com-heroku/29465. Acessado em: 23/10/2018.  
+* W3 Techs (2018). Usage of server-side programming languages for websites. Disponível em: https://w3techs.com/technologies. Acessado em: 16/10/2018.  
